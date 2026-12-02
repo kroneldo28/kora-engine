@@ -91,7 +91,17 @@ defmodule KoraWeb.RoomLive.Vues do
   def membres(assigns) do
     ~H"""
     <p class="text-sm text-base-content/75">
-      {ngettext("%{count} membre.", "%{count} membres.", length(@members))}
+      <%!-- Lot 8 (écart 20): the list counts the team, the statistics do not; in the
+           Patrimoware theme each page says what it counts. --%>
+      <%= if @pw do %>
+        {ngettext(
+          "%{count} membre, équipe comprise.",
+          "%{count} membres, équipe comprise.",
+          length(@members)
+        )}
+      <% else %>
+        {ngettext("%{count} membre.", "%{count} membres.", length(@members))}
+      <% end %>
       {gettext("Réservé aux administrateurs.")}
       {gettext("Un compte %{host} apparaît ici à sa première visite %{of_the_place}.",
         host: KoraWeb.Layouts.host_name(),
@@ -164,7 +174,10 @@ defmodule KoraWeb.RoomLive.Vues do
       {gettext("Aucune donnée patrimoniale : des messages, des salons, des présences.")}
     </p>
     <dl class={["mt-4 grid grid-cols-2 gap-2 lg:grid-cols-3", @pw && "chiffres-cles"]}>
-      <.chiffre label={gettext("Membres")} value={@overview.members} />
+      <.chiffre
+        label={if @pw, do: gettext("Membres, hors équipe"), else: gettext("Membres")}
+        value={@overview.members}
+      />
       <.chiffre label={gettext("Venus cette semaine")} value={@overview.came_this_week} />
       <.chiffre label={gettext("Messages, 7 jours")} value={@overview.messages_week} />
       <.chiffre label={gettext("Messages, 30 jours")} value={@overview.messages_month} />

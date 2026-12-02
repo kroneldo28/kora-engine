@@ -17,7 +17,9 @@ defmodule KoraWeb.MembersLiveTest do
   test "administrators see every member", %{conn: conn, account: account} do
     {:ok, _view, html} = live(sign_in(conn, admin_fixture(account)), ~p"/membres")
     assert html =~ "Awa"
-    assert html =~ "2 membres"
+    assert html =~ "2 membres."
+    # The default theme keeps its words (lot 8: nothing changes for Baraza).
+    refute html =~ "équipe comprise"
     # Shown where the messages are: the rooms stay on the side (D018).
     assert html =~ "Vos retours"
     assert html =~ "à sa première visite du club"
@@ -41,6 +43,15 @@ defmodule KoraWeb.MembersLiveTest do
       assert html =~ ~s(id="onglets-club")
       assert html =~ ~s(href="/membres")
       assert html =~ ~s(href="/statistiques")
+    end
+
+    test "each page says what it counts (lot 8, écart 20)", %{conn: conn, account: account} do
+      admin = admin_fixture(account)
+      {:ok, _view, html} = live(sign_in(conn, admin), ~p"/membres")
+      assert html =~ "2 membres, équipe comprise."
+
+      {:ok, _view, html} = live(sign_in(conn, admin), ~p"/statistiques")
+      assert html =~ "Membres, hors équipe"
     end
 
     test "a member sees neither the tabs nor the links", %{conn: conn, member: member} do

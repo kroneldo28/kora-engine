@@ -11,14 +11,14 @@
 msgid ""
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1690
+#: lib/kora_web/live/room_live/show.ex:1695
 #, elixir-autogen, elixir-format
 msgid "%{count} bien déclaré"
 msgid_plural "%{count} biens déclarés"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/kora_web/live/room_live/bulle.ex:615
+#: lib/kora_web/live/room_live/bulle.ex:616
 #, elixir-autogen, elixir-format
 msgid "%{count} image"
 msgid_plural "%{count} images"
@@ -32,21 +32,21 @@ msgid_plural "%{count} images au plus par message."
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/kora_web/live/room_live/vues.ex:216
+#: lib/kora_web/live/room_live/vues.ex:250
 #, elixir-autogen, elixir-format
 msgid "%{count} membre hors équipe"
 msgid_plural "%{count} membres hors équipe"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/kora_web/live/room_live/vues.ex:92
+#: lib/kora_web/live/room_live/vues.ex:103
 #, elixir-autogen, elixir-format
 msgid "%{count} membre."
 msgid_plural "%{count} membres."
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/kora_web/live/room_live/show.ex:1462
+#: lib/kora_web/live/room_live/show.ex:1467
 #, elixir-autogen, elixir-format
 msgid "%{count} membres dans ce %{room}, silencieux compris, dont %{team} de l'équipe."
 msgid_plural "%{count} membres dans ce %{room}, silencieux compris, dont %{team} de l'équipe."
@@ -54,8 +54,8 @@ msgstr[0] ""
 msgstr[1] ""
 
 #: lib/kora_web/live/room_live/vues.ex:76
-#: lib/kora_web/live/room_live/vues.ex:130
-#: lib/kora_web/live/room_live/vues.ex:220
+#: lib/kora_web/live/room_live/vues.ex:146
+#: lib/kora_web/live/room_live/vues.ex:254
 #, elixir-autogen, elixir-format
 msgid "%{count} message"
 msgid_plural "%{count} messages"
@@ -69,15 +69,15 @@ msgid_plural "%{count} messages qui vous nomment"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/kora_web/live/room_live/show.ex:1638
+#: lib/kora_web/live/room_live/show.ex:1643
 #, elixir-autogen, elixir-format
 msgid "%{count} message vous nomme"
 msgid_plural "%{count} messages vous nomment"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/kora_web/live/room_live/show.ex:1599
-#: lib/kora_web/live/room_live/show.ex:1647
+#: lib/kora_web/live/room_live/show.ex:1604
+#: lib/kora_web/live/room_live/show.ex:1652
 #, elixir-autogen, elixir-format
 msgid "%{count} nouveaux messages"
 msgid_plural "%{count} nouveaux messages"
@@ -91,7 +91,8 @@ msgid_plural "%{count} réponses à vos messages"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/kora_web/live/room_live/vues.ex:174
+#: lib/kora_web/live/room_live/vues.ex:199
+#: lib/kora_web/live/room_live/vues.ex:200
 #, elixir-autogen, elixir-format
 msgid "%{day} : %{n}"
 msgstr ""
@@ -144,7 +145,7 @@ msgid_plural "(%{count} images)"
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/kora_web/live/room_live/show.ex:1526
+#: lib/kora_web/live/room_live/show.ex:1531
 #, elixir-autogen, elixir-format
 msgid "(vous)"
 msgstr ""
@@ -171,7 +172,7 @@ msgstr ""
 msgid "Actions"
 msgstr ""
 
-#: lib/kora_web/live/room_live/bulle.ex:201
+#: lib/kora_web/live/room_live/bulle.ex:202
 #, elixir-autogen, elixir-format
 msgid "Actions sur ce message"
 msgstr ""
@@ -182,14 +183,14 @@ msgstr ""
 msgid "Adresse e-mail"
 msgstr ""
 
-#: lib/kora_web/live/room_live/bulle.ex:172
-#: lib/kora_web/live/room_live/show.ex:1546
+#: lib/kora_web/live/room_live/bulle.ex:173
+#: lib/kora_web/live/room_live/show.ex:1551
 #, elixir-autogen, elixir-format
 msgid "Agrandir l'image %{filename}"
 msgstr ""
 
 #: lib/kora_web/live/room_live/show.ex:1172
-#: lib/kora_web/live/room_live/show.ex:1772
+#: lib/kora_web/live/room_live/show.ex:1777
 #, elixir-autogen, elixir-format
 msgid "Annuler"
 msgstr ""
@@ -214,12 +215,12 @@ msgstr ""
 msgid "Aucune conversation pour l'instant. Pour écrire à un membre, ouvrez sa fiche en cliquant sur son nom."
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:152
+#: lib/kora_web/live/room_live/vues.ex:174
 #, elixir-autogen, elixir-format
 msgid "Aucune donnée patrimoniale : des messages, des salons, des présences."
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1536
+#: lib/kora_web/live/room_live/show.ex:1541
 #, elixir-autogen, elixir-format
 msgid "Aucune image pour l'instant."
 msgstr ""
@@ -244,7 +245,7 @@ msgstr ""
 msgid "Bonjour %{name},"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:258
+#: lib/kora_web/live/room_live/vues.ex:292
 #, elixir-autogen, elixir-format
 msgid "C'est enregistré."
 msgstr ""
@@ -314,17 +315,17 @@ msgstr ""
 msgid "Cette personne ne reçoit plus vos messages privés."
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1481
+#: lib/kora_web/live/room_live/show.ex:1486
 #, elixir-autogen, elixir-format
 msgid "Ceux qui ont écrit ici, et vous ; un point vert marque ceux qui sont là en ce moment. Les autres membres restent discrets tant qu'ils n'écrivent pas."
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1349
+#: lib/kora_web/live/room_live/show.ex:1354
 #, elixir-autogen, elixir-format
 msgid "Choisir un emoji"
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1323
+#: lib/kora_web/live/room_live/show.ex:1328
 #, elixir-autogen, elixir-format
 msgid "Choisissez un %{room}."
 msgstr ""
@@ -354,7 +355,7 @@ msgstr ""
 msgid "Conversation privée : visible de vous deux seulement."
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:225
+#: lib/kora_web/live/room_live/vues.ex:259
 #, elixir-autogen, elixir-format
 msgid "Créé le %{date} · dernière activité %{last}"
 msgstr ""
@@ -370,7 +371,7 @@ msgstr ""
 msgid "Depuis votre dernière visite :"
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1424
+#: lib/kora_web/live/room_live/show.ex:1429
 #, elixir-autogen, elixir-format
 msgid "Description du %{room}"
 msgstr ""
@@ -385,7 +386,7 @@ msgstr ""
 msgid "Du nouveau %{place_in} : %{messages}, dont %{count} pour vous"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:297
+#: lib/kora_web/live/room_live/vues.ex:331
 #, elixir-autogen, elixir-format
 msgid "Décoché, seule l'équipe %{of_the_place} peut vous écrire en privé."
 msgstr ""
@@ -395,7 +396,7 @@ msgstr ""
 msgid "Déjà membre ?"
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1447
+#: lib/kora_web/live/room_live/show.ex:1452
 #, elixir-autogen, elixir-format
 msgid "En ligne"
 msgstr ""
@@ -405,18 +406,18 @@ msgstr ""
 msgid "En veille depuis %{date}"
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1436
+#: lib/kora_web/live/room_live/show.ex:1441
 #, elixir-autogen, elixir-format
 msgid "Enregistrement…"
 msgstr ""
 
 #: lib/kora_web/live/room_live/show.ex:1262
-#: lib/kora_web/live/room_live/vues.ex:303
+#: lib/kora_web/live/room_live/vues.ex:337
 #, elixir-autogen, elixir-format
 msgid "Enregistrer"
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1438
+#: lib/kora_web/live/room_live/show.ex:1443
 #, elixir-autogen, elixir-format
 msgid "Enregistrer la description"
 msgstr ""
@@ -462,19 +463,19 @@ msgid "Envoyer"
 msgstr ""
 
 #: lib/kora_web/components/core_components.ex:75
-#: lib/kora_web/live/room_live/show.ex:1398
-#: lib/kora_web/live/room_live/show.ex:1743
+#: lib/kora_web/live/room_live/show.ex:1403
+#: lib/kora_web/live/room_live/show.ex:1748
 #, elixir-autogen, elixir-format
 msgid "Fermer"
 msgstr ""
 
 #: lib/kora_web/live/room_live/show.ex:995
-#: lib/kora_web/live/room_live/show.ex:1674
+#: lib/kora_web/live/room_live/show.ex:1679
 #, elixir-autogen, elixir-format
 msgid "Fiche de %{name}"
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1534
+#: lib/kora_web/live/room_live/show.ex:1539
 #, elixir-autogen, elixir-format
 msgid "Galerie"
 msgstr ""
@@ -499,7 +500,7 @@ msgstr ""
 msgid "Il a peut-être été remplacé."
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1768
+#: lib/kora_web/live/room_live/show.ex:1773
 #, elixir-autogen, elixir-format
 msgid "Il disparaîtra pour tout le monde, et ne pourra pas revenir."
 msgstr ""
@@ -509,7 +510,7 @@ msgstr ""
 msgid "Ils restent lisibles pour l'équipe, et se réveillent seuls dès que quelqu'un y revient."
 msgstr ""
 
-#: lib/kora_web/live/room_live/bulle.ex:614
+#: lib/kora_web/live/room_live/bulle.ex:615
 #, elixir-autogen, elixir-format
 msgid "Image"
 msgstr ""
@@ -519,12 +520,12 @@ msgstr ""
 msgid "Image introuvable."
 msgstr ""
 
-#: lib/kora_web/live/room_live/bulle.ex:176
+#: lib/kora_web/live/room_live/bulle.ex:177
 #, elixir-autogen, elixir-format
 msgid "Image jointe : %{filename}"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:160
+#: lib/kora_web/live/room_live/vues.ex:185
 #, elixir-autogen, elixir-format
 msgid "Images, 30 jours"
 msgstr ""
@@ -572,23 +573,23 @@ msgstr ""
 msgid "Le lien et le code servent une seule fois et expirent dans 20 minutes."
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:261
+#: lib/kora_web/live/room_live/vues.ex:295
 #, elixir-autogen, elixir-format
 msgid "Les autres vous voient sous le nom de"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:184
+#: lib/kora_web/live/room_live/vues.ex:210
 #, elixir-autogen, elixir-format
 msgid "Les plus actifs, 30 jours"
 msgstr ""
 
-#: lib/kora_web/live/room_live/bulle.ex:310
+#: lib/kora_web/live/room_live/bulle.ex:311
 #, elixir-autogen, elixir-format
 msgid "Marquer traité"
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1702
-#: lib/kora_web/live/room_live/vues.ex:116
+#: lib/kora_web/live/room_live/show.ex:1707
+#: lib/kora_web/live/room_live/vues.ex:132
 #, elixir-autogen, elixir-format
 msgid "Membre depuis %{date}"
 msgstr ""
@@ -601,8 +602,8 @@ msgstr ""
 #: lib/kora_web/live/room_live/show.ex:113
 #: lib/kora_web/live/room_live/show.ex:872
 #: lib/kora_web/live/room_live/show.ex:934
-#: lib/kora_web/live/room_live/show.ex:1455
-#: lib/kora_web/live/room_live/vues.ex:155
+#: lib/kora_web/live/room_live/show.ex:1460
+#: lib/kora_web/live/room_live/vues.ex:178
 #, elixir-autogen, elixir-format
 msgid "Membres"
 msgstr ""
@@ -622,17 +623,17 @@ msgstr ""
 msgid "Message supprimé par %{name}"
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1451
+#: lib/kora_web/live/room_live/show.ex:1456
 #, elixir-autogen, elixir-format
 msgid "Messages"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:168
+#: lib/kora_web/live/room_live/vues.ex:193
 #, elixir-autogen, elixir-format
 msgid "Messages par jour sur 30 jours"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:164
+#: lib/kora_web/live/room_live/vues.ex:189
 #, elixir-autogen, elixir-format
 msgid "Messages par jour, 30 derniers jours"
 msgstr ""
@@ -647,12 +648,12 @@ msgstr ""
 msgid "Messages privés"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:158
+#: lib/kora_web/live/room_live/vues.ex:183
 #, elixir-autogen, elixir-format
 msgid "Messages, 30 jours"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:157
+#: lib/kora_web/live/room_live/vues.ex:182
 #, elixir-autogen, elixir-format
 msgid "Messages, 7 jours"
 msgstr ""
@@ -662,7 +663,7 @@ msgstr ""
 msgid "Modification"
 msgstr ""
 
-#: lib/kora_web/live/room_live/bulle.ex:303
+#: lib/kora_web/live/room_live/bulle.ex:304
 #, elixir-autogen, elixir-format
 msgid "Modifier"
 msgstr ""
@@ -672,7 +673,7 @@ msgstr ""
 msgid "Ne plus recevoir ces e-mails"
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1730
+#: lib/kora_web/live/room_live/show.ex:1735
 #, elixir-autogen, elixir-format
 msgid "Ne plus recevoir ses messages privés"
 msgstr ""
@@ -698,8 +699,8 @@ msgstr ""
 msgid "Nouveaux messages"
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1592
-#: lib/kora_web/live/room_live/show.ex:1636
+#: lib/kora_web/live/room_live/show.ex:1597
+#: lib/kora_web/live/room_live/show.ex:1641
 #, elixir-autogen, elixir-format
 msgid "On vous y nomme"
 msgstr ""
@@ -714,7 +715,7 @@ msgstr ""
 msgid "Ouvrir %{room}"
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1479
+#: lib/kora_web/live/room_live/show.ex:1484
 #, elixir-autogen, elixir-format
 msgid "Participants"
 msgstr ""
@@ -734,7 +735,7 @@ msgstr ""
 msgid "Photo introuvable."
 msgstr ""
 
-#: lib/kora_web/live/room_live/bulle.ex:289
+#: lib/kora_web/live/room_live/bulle.ex:290
 #, elixir-autogen, elixir-format
 msgid "Plus de réactions"
 msgstr ""
@@ -755,7 +756,7 @@ msgstr ""
 msgid "Prénom, ou prénom et nom"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:295
+#: lib/kora_web/live/room_live/vues.ex:329
 #, elixir-autogen, elixir-format
 msgid "Recevoir des messages privés des autres membres."
 msgstr ""
@@ -766,12 +767,12 @@ msgstr ""
 msgid "Recevoir mon lien"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:283
+#: lib/kora_web/live/room_live/vues.ex:317
 #, elixir-autogen, elixir-format
 msgid "Recevoir un e-mail quand on me répond, et au plus un récapitulatif par jour des %{rooms} où il y a du nouveau"
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1739
+#: lib/kora_web/live/room_live/show.ex:1744
 #, elixir-autogen, elixir-format
 msgid "Recevoir à nouveau ses messages privés"
 msgstr ""
@@ -814,7 +815,7 @@ msgstr ""
 msgid "Rien reçu après quelques minutes ? Regardez dans les indésirables, puis"
 msgstr ""
 
-#: lib/kora_web/live/room_live/bulle.ex:310
+#: lib/kora_web/live/room_live/bulle.ex:311
 #, elixir-autogen, elixir-format
 msgid "Rouvrir"
 msgstr ""
@@ -824,12 +825,12 @@ msgstr ""
 msgid "Réactions"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:159
+#: lib/kora_web/live/room_live/vues.ex:184
 #, elixir-autogen, elixir-format
 msgid "Réactions, 30 jours"
 msgstr ""
 
-#: lib/kora_web/live/room_live/bulle.ex:282
+#: lib/kora_web/live/room_live/bulle.ex:283
 #, elixir-autogen, elixir-format
 msgid "Réagir %{emoji}"
 msgstr ""
@@ -840,7 +841,7 @@ msgstr ""
 msgid "Réglages"
 msgstr ""
 
-#: lib/kora_web/live/room_live/bulle.ex:296
+#: lib/kora_web/live/room_live/bulle.ex:297
 #, elixir-autogen, elixir-format
 msgid "Répondre"
 msgstr ""
@@ -850,8 +851,8 @@ msgstr ""
 msgid "Réponse à %{name}"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:93
-#: lib/kora_web/live/room_live/vues.ex:151
+#: lib/kora_web/live/room_live/vues.ex:105
+#: lib/kora_web/live/room_live/vues.ex:173
 #, elixir-autogen, elixir-format
 msgid "Réservé aux administrateurs."
 msgstr ""
@@ -866,7 +867,7 @@ msgstr ""
 msgid "Si cette adresse est celle d'un membre, un e-mail vient de partir. Il contient un lien et un code."
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:311
+#: lib/kora_web/live/room_live/vues.ex:345
 #, elixir-autogen, elixir-format
 msgid "Sortir sur cet appareil"
 msgstr ""
@@ -878,13 +879,13 @@ msgstr ""
 msgid "Statistiques"
 msgstr ""
 
-#: lib/kora_web/live/room_live/bulle.ex:324
-#: lib/kora_web/live/room_live/show.ex:1775
+#: lib/kora_web/live/room_live/bulle.ex:325
+#: lib/kora_web/live/room_live/show.ex:1780
 #, elixir-autogen, elixir-format
 msgid "Supprimer"
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1765
+#: lib/kora_web/live/room_live/show.ex:1770
 #, elixir-autogen, elixir-format
 msgid "Supprimer ce message ?"
 msgstr ""
@@ -906,12 +907,12 @@ msgstr ""
 msgid "Tout lire :"
 msgstr ""
 
-#: lib/kora_web/live/room_live/bulle.ex:213
+#: lib/kora_web/live/room_live/bulle.ex:214
 #, elixir-autogen, elixir-format
 msgid "Traité"
 msgstr ""
 
-#: lib/kora_web/live/room_live/bulle.ex:212
+#: lib/kora_web/live/room_live/bulle.ex:213
 #, elixir-autogen, elixir-format
 msgid "Traité par %{name}"
 msgstr ""
@@ -926,7 +927,7 @@ msgstr ""
 msgid "Un clic, et vous êtes dans %{name}."
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:94
+#: lib/kora_web/live/room_live/vues.ex:106
 #, elixir-autogen, elixir-format
 msgid "Un compte %{host} apparaît ici à sa première visite %{of_the_place}."
 msgstr ""
@@ -956,17 +957,17 @@ msgstr ""
 msgid "Une des pièces jointes n'est pas une image lisible : JPEG, PNG, WebP ou GIF."
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:156
+#: lib/kora_web/live/room_live/vues.ex:181
 #, elixir-autogen, elixir-format
 msgid "Venus cette semaine"
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1470
+#: lib/kora_web/live/room_live/show.ex:1475
 #, elixir-autogen, elixir-format
 msgid "Visible de l'équipe seulement pour l'instant."
 msgstr ""
 
-#: lib/kora_web/live/room_live/bulle.ex:86
+#: lib/kora_web/live/room_live/bulle.ex:87
 #, elixir-autogen, elixir-format
 msgid "Voir la fiche de %{name}"
 msgstr ""
@@ -997,7 +998,7 @@ msgstr ""
 msgid "Votre message dans %{room_name}"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:261
+#: lib/kora_web/live/room_live/vues.ex:295
 #, elixir-autogen, elixir-format
 msgid "Votre nom, votre photo et votre présentation se changent dans les paramètres de %{host}."
 msgstr ""
@@ -1012,7 +1013,7 @@ msgstr ""
 msgid "Votre prénom, pour que les autres sachent qui parle, et votre adresse e-mail, pour recevoir votre lien d'entrée. Pas de mot de passe."
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:277
+#: lib/kora_web/live/room_live/vues.ex:311
 #, elixir-autogen, elixir-format
 msgid "Votre prénom, tel que les autres le voient"
 msgstr ""
@@ -1054,8 +1055,8 @@ msgstr ""
 msgid "Vous y gardez accès jusqu'au %{date}, le temps de dire au revoir ou de retrouver un échange."
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1510
-#: lib/kora_web/live/room_live/vues.ex:112
+#: lib/kora_web/live/room_live/show.ex:1515
+#: lib/kora_web/live/room_live/vues.ex:128
 #, elixir-autogen, elixir-format
 msgid "admin"
 msgstr ""
@@ -1065,7 +1066,7 @@ msgstr ""
 msgid "août"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:230
+#: lib/kora_web/live/room_live/vues.ex:264
 #, elixir-autogen, elixir-format
 msgid "aucune"
 msgstr ""
@@ -1075,7 +1076,7 @@ msgstr ""
 msgid "avril"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:208
+#: lib/kora_web/live/room_live/vues.ex:242
 #, elixir-autogen, elixir-format
 msgid "calculé"
 msgstr ""
@@ -1105,7 +1106,7 @@ msgstr ""
 msgid "décembre"
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1523
+#: lib/kora_web/live/room_live/show.ex:1528
 #, elixir-autogen, elixir-format
 msgid "en ligne"
 msgstr ""
@@ -1115,8 +1116,8 @@ msgstr ""
 msgid "en ligne · Infos"
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1631
-#: lib/kora_web/live/room_live/vues.ex:213
+#: lib/kora_web/live/room_live/show.ex:1636
+#: lib/kora_web/live/room_live/vues.ex:247
 #, elixir-autogen, elixir-format
 msgid "en veille"
 msgstr ""
@@ -1177,7 +1178,7 @@ msgstr ""
 msgid "mercredi"
 msgstr ""
 
-#: lib/kora_web/live/room_live/bulle.ex:191
+#: lib/kora_web/live/room_live/bulle.ex:192
 #, elixir-autogen, elixir-format
 msgid "modifié"
 msgstr ""
@@ -1192,7 +1193,7 @@ msgstr ""
 msgid "octobre"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:236
+#: lib/kora_web/live/room_live/vues.ex:270
 #, elixir-autogen, elixir-format
 msgid "part le %{date}"
 msgstr ""
@@ -1207,7 +1208,7 @@ msgstr ""
 msgid "septembre"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:206
+#: lib/kora_web/live/room_live/vues.ex:240
 #, elixir-autogen, elixir-format
 msgid "tout le monde"
 msgstr ""
@@ -1217,7 +1218,7 @@ msgstr ""
 msgid "vendredi"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:118
+#: lib/kora_web/live/room_live/vues.ex:134
 #, elixir-autogen, elixir-format
 msgid "venu %{day}"
 msgstr ""
@@ -1227,12 +1228,12 @@ msgstr ""
 msgid "Écrire un message"
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1716
+#: lib/kora_web/live/room_live/show.ex:1721
 #, elixir-autogen, elixir-format
 msgid "Écrire un message privé"
 msgstr ""
 
-#: lib/kora_web/live/room_live/bulle.ex:317
+#: lib/kora_web/live/room_live/bulle.ex:318
 #, elixir-autogen, elixir-format
 msgid "Épingler en haut du %{room}"
 msgstr ""
@@ -1242,12 +1243,12 @@ msgstr ""
 msgid "Épinglé"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:210
+#: lib/kora_web/live/room_live/vues.ex:244
 #, elixir-autogen, elixir-format
 msgid "équipe seule"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:207
+#: lib/kora_web/live/room_live/vues.ex:241
 #, elixir-autogen, elixir-format
 msgid "équipe, jusqu'au lancement"
 msgstr ""
@@ -1292,7 +1293,7 @@ msgstr ""
 msgid "Ces %{rooms} n'ont plus aucun membre qui les justifie."
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:195
+#: lib/kora_web/live/room_live/vues.ex:229
 #, elixir-autogen, elixir-format
 msgid "Créés automatiquement à partir des comptes %{host}."
 msgstr ""
@@ -1307,66 +1308,66 @@ msgstr ""
 msgid "Si c'est une erreur, corrigez vos données dans %{host} : vous resterez."
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:387
+#: lib/kora_web/live/room_live/vues.ex:421
 #, elixir-autogen, elixir-format
 msgid "Un %{room} sans membre passe en veille ; un membre qui n'y a plus sa place en sort aussitôt."
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:379
+#: lib/kora_web/live/room_live/vues.ex:413
 #, elixir-autogen, elixir-format
 msgid "Un %{room} sans membre passe en veille ; un membre qui n'y a plus sa place le garde %{count} jour, prévenu par e-mail."
 msgid_plural "Un %{room} sans membre passe en veille ; un membre qui n'y a plus sa place le garde %{count} jours, prévenu par e-mail."
 msgstr[0] ""
 msgstr[1] ""
 
-#: lib/kora_web/live/room_live/show.ex:1415
+#: lib/kora_web/live/room_live/show.ex:1420
 #, elixir-autogen, elixir-format
 msgid "Description tenue par %{host}"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:359
+#: lib/kora_web/live/room_live/vues.ex:393
 #, elixir-autogen, elixir-format
 msgid "Foncé"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:356
+#: lib/kora_web/live/room_live/vues.ex:390
 #, elixir-autogen, elixir-format
 msgid "Jaune"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:357
+#: lib/kora_web/live/room_live/vues.ex:391
 #, elixir-autogen, elixir-format
 msgid "Moyen"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:358
+#: lib/kora_web/live/room_live/vues.ex:392
 #, elixir-autogen, elixir-format
 msgid "Moyen foncé"
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:330
+#: lib/kora_web/live/room_live/vues.ex:364
 #, elixir-autogen, elixir-format
 msgid "Pour les personnes et les mains, dans les réactions et le sélecteur d'émojis."
 msgstr ""
 
-#: lib/kora_web/live/room_live/vues.ex:328
+#: lib/kora_web/live/room_live/vues.ex:362
 #, elixir-autogen, elixir-format
 msgid "Teint des émojis"
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1486
+#: lib/kora_web/live/room_live/show.ex:1491
 #, elixir-autogen, elixir-format
 msgid "Tous les membres du %{room} ; un point vert marque ceux qui sont là en ce moment."
 msgstr ""
 
-#: lib/kora_web/live/room_live/show.ex:1473
+#: lib/kora_web/live/room_live/show.ex:1478
 #, elixir-autogen, elixir-format
 msgid "Visible de l'équipe et des modérateurs du %{room} seulement."
 msgstr ""
 
-#: lib/kora_web/live/room_live/bulle.ex:113
-#: lib/kora_web/live/room_live/bulle.ex:130
-#: lib/kora_web/live/room_live/show.ex:1516
+#: lib/kora_web/live/room_live/bulle.ex:114
+#: lib/kora_web/live/room_live/bulle.ex:131
+#: lib/kora_web/live/room_live/show.ex:1521
 #, elixir-autogen, elixir-format
 msgid "modérateur"
 msgstr ""
@@ -1379,4 +1380,16 @@ msgstr ""
 #: lib/kora_web/live/room_live/show.ex:1251
 #, elixir-autogen, elixir-format
 msgid "Écrire dans # %{room_name}…"
+msgstr ""
+
+#: lib/kora_web/live/room_live/vues.ex:97
+#, elixir-autogen, elixir-format
+msgid "%{count} membre, équipe comprise."
+msgid_plural "%{count} membres, équipe comprise."
+msgstr[0] ""
+msgstr[1] ""
+
+#: lib/kora_web/live/room_live/vues.ex:178
+#, elixir-autogen, elixir-format
+msgid "Membres, hors équipe"
 msgstr ""

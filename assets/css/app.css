@@ -655,6 +655,23 @@ h1, h2, h3, h4, h5, h6 {
   position: absolute;
   inset: -14px -10px;
 }
+/* Lot 8 (écart 22): on a phone the button's own box is 44 × 44, so that what
+   the finger finds is what a measurement finds; negative margins keep the line
+   and the drawing where they were, and no tinted disc of 44 px on a tap. */
+@media (max-width: 639px) {
+  [data-theme=patrimoware] .pied-message button[data-menu] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    margin: -14px -12px -14px -4px;
+    background: transparent;
+  }
+  [data-theme=patrimoware] .pied-message button[data-menu]::after {
+    content: none;
+  }
+}
 /* What the eye sees small, the finger finds at 44 px. */
 [data-theme=patrimoware] .bouton-infos,
 [data-theme=patrimoware] #bandeau-epingle button,

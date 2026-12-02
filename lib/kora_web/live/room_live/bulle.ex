@@ -73,7 +73,8 @@ defmodule KoraWeb.RoomLive.Bulle do
         @mine && !@plat && "justify-end",
         !@message.grouped && "mt-2",
         @plat && "message-plat",
-        @plat && !@message.grouped && "message-plat-debut"
+        @plat && !@message.grouped && "message-plat-debut",
+        @plat && @mine && "message-moi"
       ]}
     >
       <div :if={!@mine or @plat} class="w-9 shrink-0">

@@ -800,3 +800,29 @@ h1, h2, h3, h4, h5, h6 {
 [data-theme=patrimoware] .plus-actifs > li > span:last-child {
   font-family: var(--font-mono);
 }
+
+/* The reader's own messages on the right, in a pale green frame; the others on
+   the left, flat (Ronel, 2 December): who speaks reads at a glance. */
+[data-theme=patrimoware] .message-moi {
+  flex-direction: row-reverse;
+}
+[data-theme=patrimoware] .message-moi > div.relative {
+  align-items: flex-end;
+}
+[data-theme=patrimoware] .message-moi .entete-message {
+  justify-content: flex-end;
+}
+[data-theme=patrimoware] .message-moi .corps-plat {
+  padding: 8px 12px;
+  border: 1px solid var(--pw-bord-vert);
+  border-radius: 14px 14px 4px 14px;
+  background: var(--pw-vert-pale);
+}
+[data-theme=patrimoware] .message-moi .pied-message {
+  position: static;
+  justify-content: flex-end;
+  margin-top: 2px;
+}
+[data-theme=patrimoware] .message-moi .reactions {
+  justify-content: flex-end;
+}

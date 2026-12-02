@@ -28,6 +28,31 @@ defmodule KoraWeb.MembersLiveTest do
              live(sign_in(conn, member), ~p"/membres")
   end
 
+  describe "in the patrimoware theme (lot 7)" do
+    setup %{account: account} do
+      %{account: account |> Ecto.Changeset.change(theme: "patrimoware") |> Kora.Repo.update!()}
+    end
+
+    test "an administrator finds Membres and Statistiques as tabs under the title", %{
+      conn: conn,
+      account: account
+    } do
+      {:ok, _view, html} = live(sign_in(conn, admin_fixture(account)), ~p"/salons")
+      assert html =~ ~s(id="onglets-club")
+      assert html =~ ~s(href="/membres")
+      assert html =~ ~s(href="/statistiques")
+    end
+
+    test "a member sees neither the tabs nor the links", %{conn: conn, member: member} do
+      {:ok, _view, html} = live(sign_in(conn, member), ~p"/salons")
+      refute html =~ ~s(id="onglets-club")
+      refute html =~ ~s(href="/membres")
+      refute html =~ ~s(href="/statistiques")
+      # Their archived rooms stay theirs to reread (D035).
+      assert html =~ ~s(href="/salons-en-veille")
+    end
+  end
+
   test "someone who came from the host has no sign-out of their own in the club", %{
     conn: conn,
     account: account

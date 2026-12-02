@@ -51,6 +51,10 @@ defmodule KoraWeb.RoomLive.Show do
      |> assign(:visible, visible_at_connect(socket))
      |> assign(:confirm_delete, nil)
      |> assign(:badges, Kora.Badges.map(account))
+     # Lot 7 : the Patrimoware theme draws the Club like the software around it.
+     # Every other theme keeps its markup, untouched.
+     |> assign(:pw, account.theme == "patrimoware")
+     |> assign_veille(account, user)
      |> assign_form()
      |> stream(:messages, [])
      |> allow_upload(:images,
@@ -58,6 +62,17 @@ defmodule KoraWeb.RoomLive.Show do
        max_entries: @max_images,
        max_file_size: Uploads.max_bytes()
      )}
+  end
+
+  # « Salons en veille · n → » (lot 7) : the member's archived rooms, and for an
+  # administrator the idle ones too — what the page behind the link lists.
+  defp assign_veille(socket, account, user) do
+    if socket.assigns.pw do
+      idle = if User.admin?(user), do: length(Messaging.idle_rooms(account)), else: 0
+      assign(socket, :veille, length(Messaging.archived_rooms(user)) + idle)
+    else
+      assign(socket, :veille, 0)
+    end
   end
 
   @impl true
@@ -827,8 +842,9 @@ defmodule KoraWeb.RoomLive.Show do
   @impl true
   def render(assigns) do
     ~H"""
-    <div class="h-dvh flex flex-col sm:flex-row bg-base-100">
+    <div id="club" class="h-dvh flex flex-col sm:flex-row bg-base-100">
       <nav
+        id="colonne-salons"
         aria-label={Kora.Wording.rooms_title()}
         class={[
           "shrink-0 flex-col border-base-300 bg-base-200 sm:flex sm:w-64 sm:border-r",
@@ -836,7 +852,33 @@ defmodule KoraWeb.RoomLive.Show do
           !(@room || @vue) && "flex flex-1 sm:flex-none"
         ]}
       >
-        <p class="px-4 pt-5 pb-3 font-heading font-semibold text-primary">{@current_account.name}</p>
+        <p id="titre-club" class="px-4 pt-5 pb-3 font-heading font-semibold text-primary">
+          {if @pw, do: gettext("Le Club"), else: @current_account.name}
+        </p>
+        <%!-- Lot 7 : the administrators' three views, as tabs under the title. --%>
+        <div
+          :if={@pw and User.admin?(@current_user)}
+          id="onglets-club"
+          class="flex gap-0.5 px-3 pb-3"
+        >
+          <.link
+            patch={~p"/salons"}
+            aria-current={@vue not in [:members, :stats] && "page"}
+            class="onglet-club"
+          >
+            {Kora.Wording.rooms_title()}
+          </.link>
+          <.link patch={~p"/membres"} aria-current={@vue == :members && "page"} class="onglet-club">
+            {gettext("Membres")}
+          </.link>
+          <.link
+            patch={~p"/statistiques"}
+            aria-current={@vue == :stats && "page"}
+            class="onglet-club"
+          >
+            {gettext("Statistiques")}
+          </.link>
+        </div>
         <%!-- Two lists, each folded on its own (D030): the rooms are already many. --%>
         <div class="flex flex-1 flex-col overflow-y-auto px-2">
           <div id="listes-memoire" phx-hook="Listes" class="hidden"></div>
@@ -848,7 +890,7 @@ defmodule KoraWeb.RoomLive.Show do
           />
           <ul :if={@ouvertes.salons} id="liste-salons" class="flex flex-col gap-1 pb-2">
             <li :for={r <- Enum.reject(@rooms, &Room.direct?/1)}>
-              <.lien_salon r={r} room={@room} />
+              <.lien_salon r={r} room={@room} pw={@pw} />
             </li>
           </ul>
           <.entete_liste
@@ -859,7 +901,7 @@ defmodule KoraWeb.RoomLive.Show do
           />
           <ul :if={@ouvertes.prives} id="liste-prives" class="flex flex-col gap-1 pb-2">
             <li :for={r <- Enum.filter(@rooms, &Room.direct?/1)}>
-              <.lien_salon r={r} room={@room} />
+              <.lien_salon r={r} room={@room} pw={@pw} />
             </li>
             <li
               :if={not Enum.any?(@rooms, &Room.direct?/1)}
@@ -871,7 +913,7 @@ defmodule KoraWeb.RoomLive.Show do
             </li>
           </ul>
         </div>
-        <div class="flex flex-col gap-1 border-t border-base-300 px-2 py-3 text-sm">
+        <div id="liens-bas" class="flex flex-col gap-1 border-t border-base-300 px-2 py-3 text-sm">
           <.link
             patch={~p"/salons-en-veille"}
             class={[
@@ -879,10 +921,10 @@ defmodule KoraWeb.RoomLive.Show do
               @vue == :idle && "bg-base-100 font-semibold"
             ]}
           >
-            {gettext("%{rooms} en veille", rooms: Kora.Wording.rooms_title())}
+            {gettext("%{rooms} en veille", rooms: Kora.Wording.rooms_title())}<span :if={@pw}>{" · #{@veille} "}<span aria-hidden="true">→</span></span>
           </.link>
           <.link
-            :if={User.admin?(@current_user)}
+            :if={User.admin?(@current_user) and not @pw}
             patch={~p"/membres"}
             class={[
               "rounded-field px-3 py-2 hover:bg-base-100",
@@ -892,7 +934,7 @@ defmodule KoraWeb.RoomLive.Show do
             {gettext("Membres")}
           </.link>
           <.link
-            :if={User.admin?(@current_user)}
+            :if={User.admin?(@current_user) and not @pw}
             patch={~p"/statistiques"}
             class={[
               "rounded-field px-3 py-2 hover:bg-base-100",
@@ -914,7 +956,7 @@ defmodule KoraWeb.RoomLive.Show do
             :if={Layouts.host_url()}
             href={Layouts.host_url()}
             target="_top"
-            class="rounded-field px-3 py-2 hover:bg-base-100"
+            class="retour-hote rounded-field px-3 py-2 hover:bg-base-100"
           >
             {gettext("← Retour à %{host}", host: Layouts.host_name())}
           </a>
@@ -928,13 +970,21 @@ defmodule KoraWeb.RoomLive.Show do
         class="flex-1 min-w-0 min-h-0 flex flex-col"
         aria-labelledby="titre-salon"
       >
-        <header class="flex items-start gap-2 px-3 sm:px-6 py-3 border-b border-base-300">
+        <header
+          id="entete-salon"
+          class="flex items-start gap-2 px-3 sm:px-6 py-3 border-b border-base-300"
+        >
           <.link
+            :if={!@pw}
             patch={~p"/salons"}
             class="btn btn-ghost btn-sm btn-square -ml-1 sm:hidden"
             aria-label={gettext("Tous les %{rooms}", rooms: Kora.Wording.rooms())}
           >
             <.icon name="hero-chevron-left" class="size-5" />
+          </.link>
+          <%!-- Lot 7, on a phone: « ← Salons », written. --%>
+          <.link :if={@pw} patch={~p"/salons"} class="retour-salons sm:hidden">
+            <span aria-hidden="true">←</span> {Kora.Wording.rooms_title()}
           </.link>
           <div :if={@room.interlocuteur} class="flex min-w-0 flex-1 items-center gap-3">
             <button
@@ -957,7 +1007,8 @@ defmodule KoraWeb.RoomLive.Show do
           </div>
           <div :if={!@room.interlocuteur} class="min-w-0 flex-1">
             <h1 id="titre-salon" class="font-heading text-lg font-semibold">
-              {titre_salon(@room.name)}
+              <span :if={@pw} aria-hidden="true" class="diese">#</span>
+              {if @pw, do: @room.name, else: titre_salon(@room.name)}
             </h1>
             <p :if={@room.description} class="text-sm text-base-content/75">{@room.description}</p>
           </div>
@@ -965,7 +1016,7 @@ defmodule KoraWeb.RoomLive.Show do
             :if={!@room.interlocuteur}
             type="button"
             phx-click="panel"
-            class="btn btn-ghost btn-sm shrink-0 cursor-pointer gap-1.5"
+            class="bouton-infos btn btn-ghost btn-sm shrink-0 cursor-pointer gap-1.5"
             aria-label={
               gettext("Infos du %{room}, %{count} en ligne",
                 room: Kora.Wording.room(),
@@ -993,6 +1044,7 @@ defmodule KoraWeb.RoomLive.Show do
         <%!-- Le message épinglé (D030) : toujours en haut, en entier sur demande. --%>
         <div
           :if={@epingle}
+          id="bandeau-epingle"
           class="flex items-start gap-3 border-b border-base-300 bg-base-200 px-4 sm:px-6 py-2.5"
         >
           <.icon name="hero-bookmark" class="mt-0.5 size-4 shrink-0 text-primary" />
@@ -1036,6 +1088,7 @@ defmodule KoraWeb.RoomLive.Show do
                 moderateur={@moderateur}
                 moderateurs={@moderateurs}
                 lecture_seule={Room.archived?(@room)}
+                plat={@pw}
               />
             </li>
           </ol>
@@ -1193,7 +1246,11 @@ defmodule KoraWeb.RoomLive.Show do
                 id="composer-body"
                 name={@form[:body].name}
                 rows="1"
-                placeholder={gettext("Écrire un message")}
+                placeholder={
+                  if @pw and !@room.interlocuteur,
+                    do: gettext("Écrire dans # %{room_name}…", room_name: @room.name),
+                    else: gettext("Écrire un message")
+                }
                 class="textarea textarea-bordered w-full min-h-11 max-h-48 resize-none leading-snug text-base"
               >{Phoenix.HTML.Form.normalize_value("textarea", @form[:body].value)}</textarea>
             </label>
@@ -1245,8 +1302,13 @@ defmodule KoraWeb.RoomLive.Show do
             archived={@archived}
             admin={User.admin?(@current_user)}
           />
-          <Vues.membres :if={@vue == :members} members={@members} badges={@badges} />
-          <Vues.statistiques :if={@vue == :stats} overview={@overview} rooms={@stats_rooms} />
+          <Vues.membres :if={@vue == :members} members={@members} badges={@badges} pw={@pw} />
+          <Vues.statistiques
+            :if={@vue == :stats}
+            overview={@overview}
+            rooms={@stats_rooms}
+            pw={@pw}
+          />
           <Vues.reglages
             :if={@vue == :settings}
             form={@settings_form}
@@ -1522,7 +1584,7 @@ defmodule KoraWeb.RoomLive.Show do
       phx-value-liste={@cle}
       aria-expanded={to_string(@ouverte)}
       aria-controls={"liste-" <> @cle}
-      class="mt-2 flex w-full cursor-pointer items-center gap-2 rounded-field px-3 py-2 text-left text-xs font-semibold uppercase tracking-wide text-base-content/70 hover:bg-base-100"
+      class="entete-liste mt-2 flex w-full cursor-pointer items-center gap-2 rounded-field px-3 py-2 text-left text-xs font-semibold uppercase tracking-wide text-base-content/70 hover:bg-base-100"
     >
       <.icon
         name="hero-chevron-right"
@@ -1549,6 +1611,7 @@ defmodule KoraWeb.RoomLive.Show do
 
   attr :r, :map, required: true
   attr :room, :map, default: nil
+  attr :pw, :boolean, default: false
 
   # A row of the list: a room, or a private conversation under the other
   # person's name and photo (D030).
@@ -1558,7 +1621,7 @@ defmodule KoraWeb.RoomLive.Show do
       patch={~p"/salons/#{@r.id}"}
       aria-current={@room && @room.id == @r.id && "page"}
       class={[
-        "flex items-center gap-2 rounded-field px-3 py-3 sm:py-2 text-[15px] sm:text-sm",
+        "salon flex items-center gap-2 rounded-field px-3 py-3 sm:py-2 text-[15px] sm:text-sm",
         @room && @room.id == @r.id && "bg-base-100 border border-base-300 font-semibold",
         !(@room && @room.id == @r.id) && "border border-transparent hover:bg-base-100",
         @r.unread && "font-semibold text-secondary"
@@ -1584,12 +1647,12 @@ defmodule KoraWeb.RoomLive.Show do
       </span>
       <span
         :if={@r.unread_count > 0}
-        class="rounded-full bg-primary px-1.5 py-0.5 text-xs font-semibold tabular-nums text-primary-content"
+        class="non-lus rounded-full bg-primary px-1.5 py-0.5 text-xs font-semibold tabular-nums text-primary-content"
         aria-label={
           ngettext("%{count} nouveaux messages", "%{count} nouveaux messages", @r.unread_count)
         }
       >
-        {@r.unread_count}
+        {if @pw and @r.unread_count > 99, do: "99+", else: @r.unread_count}
       </span>
     </.link>
     """

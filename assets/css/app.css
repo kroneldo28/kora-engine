@@ -193,6 +193,92 @@ h1, h2, h3, h4, h5, h6 {
 [data-theme=patrimoware] {
   --font-heading: 'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
   --font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+/* Patrimoware theme: its three typefaces, served from the repository like
+   Patrimoware serves them (DEC-112 there), never from Google Fonts. The same
+   files, cut the same way (latin, latin-ext). A @font-face only downloads when
+   a rendered text uses its family: the other themes never fetch these. */
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('/fonts/patrimoware/bricolage-grotesque-latin-ext.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/patrimoware/inter-latin-ext.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('/fonts/patrimoware/ibm-plex-mono-400-latin-ext.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('/fonts/patrimoware/ibm-plex-mono-500-latin-ext.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('/fonts/patrimoware/ibm-plex-mono-600-latin-ext.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('/fonts/patrimoware/bricolage-grotesque-latin.woff2') format('woff2');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/patrimoware/inter-latin.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('/fonts/patrimoware/ibm-plex-mono-400-latin.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('/fonts/patrimoware/ibm-plex-mono-500-latin.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('/fonts/patrimoware/ibm-plex-mono-600-latin.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 /* Kwemou theme (Baraza, D031): the Kwemou charter — Terre, Sauge, Encre on
@@ -239,3 +325,478 @@ h1, h2, h3, h4, h5, h6 {
 
 /* An empty room says so; the stream container has no other way to know. */
 #messages:not(:has(li)) + #fil-vide { display: block; }
+
+/* ---------------------------------------------------------------------------
+   Lot 7 — the Club takes the look of Patrimoware's software (lot 5 there).
+   Everything below is scoped to the patrimoware theme: Baraza (kwemou) and the
+   default theme must not move by a pixel. The markup only gained ids and
+   classes that nothing else styles. Unlayered on purpose: these rules beat
+   Tailwind's utilities, which live in a layer.
+   ------------------------------------------------------------------------- */
+[data-theme=patrimoware] {
+  --pw-grundbuch: #0d3b2e;
+  --pw-vert: #17795c;
+  --pw-vert-pale: #e4efe9;
+  --pw-bord-vert: #c3dcce;
+  --pw-encre: #14201c;
+  --pw-registre-fort: #4c5c56;
+  --pw-ligne: #dde4e0;
+  --pw-ligne-forte: #c2cdc6;
+  --pw-papier: #f7f9f7;
+  --pw-papier-creux: #edf1ee;
+  --pw-alerte: #b33a2e;
+}
+
+/* 1. The frame: on papier, two or three white cards. */
+@media (min-width: 640px) {
+  [data-theme=patrimoware] #club {
+    gap: 16px;
+    padding: 16px;
+    background: var(--pw-papier);
+  }
+  [data-theme=patrimoware] #colonne-salons,
+  [data-theme=patrimoware] #club > section {
+    overflow: hidden;
+    border: 1px solid var(--pw-ligne);
+    border-radius: 14px;
+    background: #fff;
+  }
+  [data-theme=patrimoware] #colonne-salons {
+    width: 280px;
+  }
+}
+/* In Patrimoware's frame, Patrimoware is around: no way back to it from here. */
+[data-theme=patrimoware][data-cadre] .retour-hote {
+  display: none;
+}
+
+/* 2. The rooms column. */
+[data-theme=patrimoware] #colonne-salons {
+  background: #fff;
+}
+[data-theme=patrimoware] #titre-club {
+  padding: 20px 16px 12px;
+  color: var(--pw-encre);
+  font-size: 20px;
+  line-height: 1.2;
+}
+[data-theme=patrimoware] #onglets-club {
+  margin: 0 12px;
+  padding: 0 0 12px;
+  border-bottom: 1px solid var(--pw-ligne);
+}
+[data-theme=patrimoware] .onglet-club {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  height: 36px;
+  padding: 0 10px;
+  border-radius: 8px;
+  color: var(--pw-registre-fort);
+  font-size: 14px;
+  white-space: nowrap;
+  transition: background-color 150ms;
+}
+/* 36 px drawn, 44 px to touch. */
+[data-theme=patrimoware] .onglet-club::after {
+  content: "";
+  position: absolute;
+  inset: -4px 0;
+}
+[data-theme=patrimoware] .onglet-club:hover {
+  background: var(--pw-papier-creux);
+}
+[data-theme=patrimoware] .onglet-club[aria-current=page] {
+  background: var(--pw-vert-pale);
+  color: var(--pw-grundbuch);
+  font-weight: 600;
+}
+[data-theme=patrimoware] .entete-liste {
+  margin-top: 12px;
+  color: var(--pw-registre-fort);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+}
+[data-theme=patrimoware] .salon {
+  min-height: 44px;
+  padding-top: 0;
+  padding-bottom: 0;
+  border: 0;
+  border-radius: 8px;
+  color: var(--pw-encre);
+  font-size: 15px;
+}
+[data-theme=patrimoware] .salon:hover {
+  background: var(--pw-papier-creux);
+}
+[data-theme=patrimoware] .salon > span[aria-hidden]:first-child {
+  color: var(--pw-registre-fort);
+}
+[data-theme=patrimoware] .salon[aria-current=page] {
+  background: var(--pw-vert-pale);
+  color: var(--pw-grundbuch);
+  font-weight: 600;
+}
+[data-theme=patrimoware] .non-lus {
+  display: inline-flex;
+  min-width: 24px;
+  height: 24px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--pw-vert);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 500;
+}
+[data-theme=patrimoware] #liens-bas {
+  border-top-color: var(--pw-ligne);
+}
+[data-theme=patrimoware] #liens-bas a {
+  display: flex;
+  min-height: 44px;
+  align-items: center;
+  border-radius: 8px;
+}
+[data-theme=patrimoware] #liens-bas a:first-child {
+  color: var(--pw-vert);
+  font-weight: 600;
+}
+
+/* 3. The conversation. */
+[data-theme=patrimoware] #entete-salon {
+  align-items: center;
+  border-bottom-color: var(--pw-ligne);
+}
+[data-theme=patrimoware] #titre-salon {
+  color: var(--pw-encre);
+  font-size: 18px;
+  font-weight: 600;
+}
+[data-theme=patrimoware] #titre-salon .diese {
+  color: var(--pw-registre-fort);
+}
+[data-theme=patrimoware] #entete-salon p {
+  color: var(--pw-registre-fort);
+  font-size: 13px;
+}
+[data-theme=patrimoware] .bouton-infos {
+  height: 40px;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1px solid var(--pw-ligne-forte);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--pw-encre);
+  font-size: 14px;
+  font-weight: 500;
+}
+[data-theme=patrimoware] .bouton-infos:hover {
+  background: var(--pw-papier-creux);
+}
+[data-theme=patrimoware] .retour-salons {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 6px;
+  padding-right: 4px;
+  color: var(--pw-vert);
+  font-size: 15px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+@media (min-width: 640px) {
+  [data-theme=patrimoware] .retour-salons {
+    display: none;
+  }
+}
+/* Pinned, archived: papier-creux, a border, and their written title. */
+[data-theme=patrimoware] #bandeau-epingle,
+[data-theme=patrimoware] #bandeau-archive {
+  border-bottom: 1px solid var(--pw-ligne);
+  background: var(--pw-papier-creux);
+}
+
+/* Messages, flat. */
+[data-theme=patrimoware] .message-plat {
+  margin-top: 2px;
+}
+[data-theme=patrimoware] .message-plat-debut {
+  margin-top: 18px;
+}
+[data-theme=patrimoware] .entete-message {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 2px;
+}
+[data-theme=patrimoware] .entete-message .auteur {
+  color: var(--pw-encre);
+  font-size: 14px;
+  font-weight: 600;
+}
+[data-theme=patrimoware] .entete-message .heure {
+  color: var(--pw-registre-fort);
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+[data-theme=patrimoware] .corps-plat {
+  max-width: 560px;
+  color: var(--pw-encre);
+}
+[data-theme=patrimoware] .corps-plat > p:not(.pied-message) {
+  font-size: 15px;
+  line-height: 1.5;
+}
+/* « modifié » and the « ⋯ » sit at the top right of the message: no extra line
+   under each text. */
+[data-theme=patrimoware] .pied-message {
+  position: absolute;
+  top: 0;
+  right: 0;
+  margin: 0;
+}
+[data-theme=patrimoware] .separateur-jour,
+[data-theme=patrimoware] .separateur-nouveaux {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 0 4px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+[data-theme=patrimoware] .separateur-jour {
+  color: var(--pw-registre-fort);
+}
+[data-theme=patrimoware] .separateur-nouveaux {
+  color: var(--pw-vert);
+}
+[data-theme=patrimoware] .separateur-jour::before,
+[data-theme=patrimoware] .separateur-jour::after,
+[data-theme=patrimoware] .separateur-nouveaux::before,
+[data-theme=patrimoware] .separateur-nouveaux::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--pw-ligne);
+}
+[data-theme=patrimoware] .separateur-nouveaux::before,
+[data-theme=patrimoware] .separateur-nouveaux::after {
+  background: var(--pw-bord-vert);
+}
+/* Reactions: 28 px pills, 44 px to touch. */
+[data-theme=patrimoware] .reactions {
+  gap: 6px;
+  margin-top: 6px;
+}
+[data-theme=patrimoware] .reactions > button {
+  position: relative;
+  height: 28px;
+  padding: 0 10px;
+  border-color: var(--pw-ligne);
+  background: #fff;
+}
+[data-theme=patrimoware] .reactions > button::after {
+  content: "";
+  position: absolute;
+  inset: -8px -3px;
+}
+[data-theme=patrimoware] .reactions > button[aria-pressed=true] {
+  border-color: var(--pw-bord-vert);
+  background: var(--pw-vert-pale);
+}
+[data-theme=patrimoware] .reactions > button span:last-child {
+  color: var(--pw-registre-fort);
+  font-family: var(--font-mono);
+}
+
+/* The field: 48 px, 16 px text (no forced zoom on an iPhone). */
+[data-theme=patrimoware] #composer {
+  border-top-color: var(--pw-ligne);
+}
+[data-theme=patrimoware] #composer-body {
+  min-height: 48px;
+  padding: 12px 14px;
+  border-color: var(--pw-ligne-forte);
+  border-radius: 8px;
+  font-size: 16px;
+}
+[data-theme=patrimoware] #composer .btn-ghost.btn-square {
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--pw-ligne-forte);
+  border-radius: 8px;
+  background: #fff;
+}
+[data-theme=patrimoware] #composer button[type=submit] {
+  height: 48px;
+  min-height: 48px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--pw-grundbuch);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+}
+/* The « ⋯ » of a message: small to the eye, 44 px to the finger. */
+[data-theme=patrimoware] .pied-message button[data-menu] {
+  position: relative;
+}
+[data-theme=patrimoware] .pied-message button[data-menu]::after {
+  content: "";
+  position: absolute;
+  inset: -14px -10px;
+}
+/* What the eye sees small, the finger finds at 44 px. */
+[data-theme=patrimoware] .bouton-infos,
+[data-theme=patrimoware] #bandeau-epingle button,
+[data-theme=patrimoware] .message-plat button[phx-click=profile] {
+  position: relative;
+}
+[data-theme=patrimoware] .bouton-infos::after,
+[data-theme=patrimoware] #bandeau-epingle button::after,
+[data-theme=patrimoware] .message-plat > div > button[phx-click=profile]::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+}
+[data-theme=patrimoware] #bandeau-epingle button::after {
+  inset: -10px -4px;
+}
+[data-theme=patrimoware] .entete-message .auteur::after {
+  content: "";
+  position: absolute;
+  inset: -12px -4px;
+}
+[data-theme=patrimoware] #composer-body::placeholder {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 6. Members and statistics (administrators). */
+[data-theme=patrimoware] .cartes-membres {
+  display: grid;
+  gap: 12px;
+}
+@media (min-width: 1024px) {
+  [data-theme=patrimoware] .cartes-membres {
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  }
+}
+[data-theme=patrimoware] .cartes-membres > li > button {
+  min-height: 80px;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid var(--pw-ligne);
+  border-radius: 14px;
+  background: #fff;
+}
+[data-theme=patrimoware] .cartes-membres > li > button:hover {
+  border-color: var(--pw-ligne-forte);
+  background: #fff;
+}
+[data-theme=patrimoware] .cartes-membres [class*="group/avatar"] {
+  width: 48px;
+  height: 48px;
+}
+[data-theme=patrimoware] .cartes-membres > li > button > span:last-child {
+  color: var(--pw-registre-fort);
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+[data-theme=patrimoware] .chiffres-cles {
+  gap: 12px;
+}
+[data-theme=patrimoware] .chiffres-cles > div {
+  padding: 20px;
+  border: 1px solid var(--pw-ligne);
+  border-radius: 14px;
+  background: #fff;
+}
+[data-theme=patrimoware] .chiffres-cles dt {
+  color: var(--pw-registre-fort);
+  font-size: 14px;
+}
+[data-theme=patrimoware] .chiffres-cles dd {
+  margin-top: 4px;
+  color: var(--pw-vert);
+  font-family: var(--font-mono);
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+[data-theme=patrimoware] .carte-stats {
+  padding: 20px;
+  border-color: var(--pw-ligne);
+  border-radius: 14px;
+  background: #fff;
+}
+[data-theme=patrimoware] .carte-stats h3 {
+  color: var(--pw-encre);
+  font-family: var(--font-heading);
+  font-size: 17px;
+}
+[data-theme=patrimoware] .barres-jours {
+  height: 140px;
+  gap: 3px;
+  border-bottom: 1px solid var(--pw-ligne-forte);
+}
+[data-theme=patrimoware] .barres-jours > div {
+  position: relative;
+  border-radius: 2px 2px 0 0;
+  background: var(--pw-vert);
+}
+/* The day and its number in a bubble, by mouse; the list below stays the text. */
+[data-theme=patrimoware] .barres-jours > div:hover::after {
+  content: attr(data-bulle);
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  z-index: 10;
+  padding: 4px 8px;
+  border: 1px solid var(--pw-ligne-forte);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--pw-encre);
+  font-family: var(--font-mono);
+  font-size: 12px;
+  white-space: nowrap;
+  transform: translateX(-50%);
+}
+[data-theme=patrimoware] .plus-actifs > li {
+  align-items: center;
+  gap: 16px;
+  padding: 10px 0;
+}
+[data-theme=patrimoware] .plus-actifs > li > span:first-child {
+  width: 30%;
+  font-weight: 600;
+}
+[data-theme=patrimoware] .barre-actif {
+  position: relative;
+  flex: 1;
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--pw-papier-creux);
+}
+[data-theme=patrimoware] .barre-actif::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--part);
+  border-radius: 999px;
+  background: var(--pw-vert);
+}
+[data-theme=patrimoware] .plus-actifs > li > span:last-child {
+  font-family: var(--font-mono);
+}

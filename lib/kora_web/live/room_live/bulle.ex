@@ -26,6 +26,9 @@ defmodule KoraWeb.RoomLive.Bulle do
   # Le lecteur modère ce salon (D037), et les modérateurs du salon pour leur badge.
   attr :moderateur, :boolean, default: false
   attr :moderateurs, :any, default: MapSet.new()
+  # Lot 7 : the Patrimoware theme lays messages flat, one under the other, the
+  # reader's own included — no bubble. Every other theme keeps its bubbles.
+  attr :plat, :boolean, default: false
 
   def bulle(assigns) do
     moderation =
@@ -38,15 +41,21 @@ defmodule KoraWeb.RoomLive.Bulle do
       |> assign(:menu, !assigns.lecture_seule or moderation)
 
     ~H"""
-    <div :if={@message.day_label} class="flex justify-center py-2" role="separator">
+    <div :if={@message.day_label && !@plat} class="flex justify-center py-2" role="separator">
       <span class="rounded-full border border-base-300 bg-base-100 px-3 py-0.5 text-xs text-base-content/70">
         {@message.day_label}
       </span>
     </div>
-    <div :if={@message.first_unread} class="flex items-center gap-3 py-2" role="separator">
+    <div :if={@message.day_label && @plat} class="separateur-jour" role="separator">
+      <span>{@message.day_label}</span>
+    </div>
+    <div :if={@message.first_unread && !@plat} class="flex items-center gap-3 py-2" role="separator">
       <span class="h-px flex-1 bg-error/40"></span>
       <span class="text-xs font-semibold text-error">{gettext("Nouveaux messages")}</span>
       <span class="h-px flex-1 bg-error/40"></span>
+    </div>
+    <div :if={@message.first_unread && @plat} class="separateur-nouveaux" role="separator">
+      <span>{gettext("Nouveaux messages")}</span>
     </div>
 
     <div :if={supprime?(@message)} class="flex justify-center py-1">
@@ -59,9 +68,15 @@ defmodule KoraWeb.RoomLive.Bulle do
 
     <div
       :if={!supprime?(@message)}
-      class={["flex gap-2", @mine && "justify-end", !@message.grouped && "mt-2"]}
+      class={[
+        "flex gap-2",
+        @mine && !@plat && "justify-end",
+        !@message.grouped && "mt-2",
+        @plat && "message-plat",
+        @plat && !@message.grouped && "message-plat-debut"
+      ]}
     >
-      <div :if={!@mine} class="w-9 shrink-0">
+      <div :if={!@mine or @plat} class="w-9 shrink-0">
         <button
           :if={!@message.grouped}
           type="button"
@@ -77,9 +92,14 @@ defmodule KoraWeb.RoomLive.Bulle do
       <%!-- min-w-0 and max-w-full: a quoted reply is truncated on one line, and
            its min-content width would otherwise size the bubble — wider than a
            phone, overflowing to the left on one's own messages. --%>
-      <div class={["relative flex min-w-0 max-w-[85%] sm:max-w-[70%] flex-col", @mine && "items-end"]}>
+      <div class={[
+        "relative flex min-w-0 flex-col",
+        !@plat && "max-w-[85%] sm:max-w-[70%]",
+        @plat && "flex-1",
+        @mine && !@plat && "items-end"
+      ]}>
         <button
-          :if={!@message.grouped && !@mine}
+          :if={!@message.grouped && !@mine && !@plat}
           type="button"
           phx-click="profile"
           phx-value-id={@message.creator_id}
@@ -93,11 +113,33 @@ defmodule KoraWeb.RoomLive.Bulle do
             {gettext("modérateur")}
           </span>
         </button>
+        <%!-- Flat (lot 7): the name, then the time in Plex Mono, on one line. --%>
+        <p :if={!@message.grouped && @plat} class="entete-message">
+          <button
+            type="button"
+            phx-click="profile"
+            phx-value-id={@message.creator_id}
+            class="auteur cursor-pointer hover:underline"
+          >
+            {@message.creator.name}
+          </button>
+          <span
+            :if={MapSet.member?(@moderateurs, @message.creator_id) and !User.admin?(@message.creator)}
+            class="text-xs text-base-content/60"
+          >
+            {gettext("modérateur")}
+          </span>
+          <time class="heure" datetime={DateTime.to_iso8601(@message.inserted_at)}>
+            {Fil.local_time(@message.inserted_at)}
+          </time>
+        </p>
 
         <div class={[
-          "min-w-0 max-w-full rounded-2xl border px-3.5 py-2",
-          @mine && "rounded-br-md border-[#c3dcce] bg-[#e4efe9]",
-          !@mine && "rounded-bl-md border-base-300 bg-base-100"
+          "min-w-0 max-w-full",
+          !@plat && "rounded-2xl border px-3.5 py-2",
+          @mine && !@plat && "rounded-br-md border-[#c3dcce] bg-[#e4efe9]",
+          !@mine && !@plat && "rounded-bl-md border-base-300 bg-base-100",
+          @plat && "corps-plat"
         ]}>
           <button
             :if={@message.reply_to}
@@ -142,9 +184,12 @@ defmodule KoraWeb.RoomLive.Bulle do
             </button>
           </div>
 
-          <p class="mt-0.5 flex items-center justify-end gap-1.5 text-[11px] text-base-content/55">
+          <p class={[
+            "mt-0.5 flex items-center justify-end gap-1.5 text-[11px] text-base-content/55",
+            @plat && "pied-message"
+          ]}>
             <span :if={@message.edited_at}>{gettext("modifié")}</span>
-            <time datetime={DateTime.to_iso8601(@message.inserted_at)}>
+            <time :if={!@plat} datetime={DateTime.to_iso8601(@message.inserted_at)}>
               {Fil.local_time(@message.inserted_at)}
             </time>
             <button
@@ -170,7 +215,7 @@ defmodule KoraWeb.RoomLive.Bulle do
 
         <div
           :if={@message.reactions != []}
-          class={["mt-1 flex flex-wrap gap-1", @mine && "justify-end"]}
+          class={["mt-1 flex flex-wrap gap-1", @mine && !@plat && "justify-end", @plat && "reactions"]}
         >
           <button
             :for={{emoji, n, moi, noms} <- reactions(@message, @current_user)}

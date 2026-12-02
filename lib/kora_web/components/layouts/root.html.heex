@@ -25,12 +25,25 @@
         content="Kora is a white-label community platform with real-time messaging, rankings, and gamification. Create your own community in minutes."
       />
     <% end %>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <%!-- The Patrimoware theme serves its fonts from the repository (app.css): no call to Google. --%>
+    <link
+      :if={!(assigns[:current_account] && @current_account.theme == "patrimoware")}
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      :if={!(assigns[:current_account] && @current_account.theme == "patrimoware")}
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
     <link
       :if={assigns[:current_account] && @current_account.theme == "patrimoware"}
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;600&display=swap"
-      rel="stylesheet"
+      rel="preload"
+      href="/fonts/patrimoware/inter-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
     />
     <link
       :if={assigns[:current_account] && @current_account.theme == "kwemou"}
@@ -44,6 +57,10 @@
     />
     <link phx-track-static rel="stylesheet" href={~p"/assets/css/app.css"} />
     <script defer phx-track-static type="text/javascript" src={~p"/assets/js/app.js"}>
+    </script>
+    <script>
+      // Shown inside its host's page (D010): the theme may leave out what the host already draws.
+      if (window.self !== window.top) document.documentElement.setAttribute("data-cadre", "");
     </script>
     <script>
       (() => {

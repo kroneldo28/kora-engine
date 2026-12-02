@@ -85,6 +85,8 @@ defmodule KoraWeb.RoomLive.Vues do
 
   attr :members, :list, required: true
   attr :badges, :map, default: %{}
+  # Lot 7 : in the Patrimoware theme, the members as cards, two columns from 1024 px.
+  attr :pw, :boolean, default: false
 
   def membres(assigns) do
     ~H"""
@@ -96,7 +98,11 @@ defmodule KoraWeb.RoomLive.Vues do
         of_the_place: Kora.Emails.wording(:of_the_place)
       )}
     </p>
-    <ul class="mt-4 divide-y divide-base-300 rounded-box border border-base-300 bg-base-100">
+    <ul class={[
+      "mt-4",
+      !@pw && "divide-y divide-base-300 rounded-box border border-base-300 bg-base-100",
+      @pw && "cartes-membres"
+    ]}>
       <li :for={m <- @members}>
         <button
           type="button"
@@ -137,6 +143,8 @@ defmodule KoraWeb.RoomLive.Vues do
 
   attr :overview, :map, required: true
   attr :rooms, :list, required: true
+  # Lot 7 : key figures, bars and their bubble in the Patrimoware theme.
+  attr :pw, :boolean, default: false
 
   def statistiques(assigns) do
     assigns =
@@ -145,13 +153,17 @@ defmodule KoraWeb.RoomLive.Vues do
         :max_day,
         assigns.overview.per_day |> Enum.map(&elem(&1, 1)) |> Enum.max(fn -> 0 end) |> max(1)
       )
+      |> assign(
+        :max_writer,
+        assigns.overview.top_writers |> Enum.map(&elem(&1, 1)) |> Enum.max(fn -> 0 end) |> max(1)
+      )
 
     ~H"""
     <p class="text-sm text-base-content/75">
       {gettext("Réservé aux administrateurs.")}
       {gettext("Aucune donnée patrimoniale : des messages, des salons, des présences.")}
     </p>
-    <dl class="mt-4 grid grid-cols-2 gap-2 lg:grid-cols-3">
+    <dl class={["mt-4 grid grid-cols-2 gap-2 lg:grid-cols-3", @pw && "chiffres-cles"]}>
       <.chiffre label={gettext("Membres")} value={@overview.members} />
       <.chiffre label={gettext("Venus cette semaine")} value={@overview.came_this_week} />
       <.chiffre label={gettext("Messages, 7 jours")} value={@overview.messages_week} />
@@ -160,10 +172,10 @@ defmodule KoraWeb.RoomLive.Vues do
       <.chiffre label={gettext("Images, 30 jours")} value={@overview.images_month} />
     </dl>
 
-    <section class="mt-5 rounded-box border border-base-300 bg-base-100 p-4">
+    <section class={["mt-5 rounded-box border border-base-300 bg-base-100 p-4", @pw && "carte-stats"]}>
       <h3 class="text-sm font-semibold">{gettext("Messages par jour, 30 derniers jours")}</h3>
       <div
-        class="mt-3 flex h-24 items-end gap-0.5"
+        class={["mt-3 flex h-24 items-end gap-0.5", @pw && "barres-jours"]}
         role="img"
         aria-label={gettext("Messages par jour sur 30 jours")}
       >
@@ -171,7 +183,8 @@ defmodule KoraWeb.RoomLive.Vues do
           :for={{day, n} <- @overview.per_day}
           class="flex-1 rounded-t-sm bg-primary/70"
           style={"height: #{max(2, round(n / @max_day * 100))}%"}
-          title={gettext("%{day} : %{n}", day: Fil.numeric_day(day), n: n)}
+          title={!@pw && gettext("%{day} : %{n}", day: Fil.numeric_day(day), n: n)}
+          data-bulle={@pw && gettext("%{day} : %{n}", day: Fil.numeric_day(day), n: n)}
         >
         </div>
       </div>
@@ -179,12 +192,20 @@ defmodule KoraWeb.RoomLive.Vues do
 
     <section
       :if={@overview.top_writers != []}
-      class="mt-5 rounded-box border border-base-300 bg-base-100 p-4"
+      class={["mt-5 rounded-box border border-base-300 bg-base-100 p-4", @pw && "carte-stats"]}
     >
       <h3 class="text-sm font-semibold">{gettext("Les plus actifs, 30 jours")}</h3>
-      <ol class="mt-2 divide-y divide-base-300 text-sm">
+      <ol class={["mt-2 divide-y divide-base-300 text-sm", @pw && "plus-actifs"]}>
         <li :for={{name, n} <- @overview.top_writers} class="flex justify-between py-1.5">
-          <span>{name}</span><span class="tabular-nums text-base-content/75">{n}</span>
+          <span>{name}</span>
+          <span
+            :if={@pw}
+            class="barre-actif"
+            aria-hidden="true"
+            style={"--part: #{round(n / @max_writer * 100)}%"}
+          >
+          </span>
+          <span class="tabular-nums text-base-content/75">{n}</span>
         </li>
       </ol>
     </section>

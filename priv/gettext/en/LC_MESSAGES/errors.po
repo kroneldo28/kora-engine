@@ -119,13 +119,13 @@ msgid_plural "%{count} caractères au plus."
 msgstr[0] "%{count} character at most."
 msgstr[1] "%{count} characters at most."
 
-#: lib/kora/accounts/user.ex:54
-#: lib/kora/accounts/user.ex:69
+#: lib/kora/accounts/user.ex:64
+#: lib/kora/accounts/user.ex:79
 #, elixir-autogen, elixir-format
 msgid "Ce champ est nécessaire."
 msgstr "This field is required."
 
-#: lib/kora/accounts/user.ex:59
+#: lib/kora/accounts/user.ex:69
 #, elixir-autogen, elixir-format
 msgid "Cette adresse ne semble pas complète."
 msgstr "This address doesn't look complete."

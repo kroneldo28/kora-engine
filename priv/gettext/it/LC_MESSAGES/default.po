@@ -11,21 +11,21 @@ msgstr ""
 "Language: it\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: lib/kora_web/live/room_live/show.ex:1622
+#: lib/kora_web/live/room_live/show.ex:1690
 #, elixir-autogen, elixir-format
 msgid "%{count} bien déclaré"
 msgid_plural "%{count} biens déclarés"
 msgstr[0] "%{count} immobile dichiarato"
 msgstr[1] "%{count} immobili dichiarati"
 
-#: lib/kora_web/live/room_live/bulle.ex:415
+#: lib/kora_web/live/room_live/bulle.ex:615
 #, elixir-autogen, elixir-format
 msgid "%{count} image"
 msgid_plural "%{count} images"
 msgstr[0] "%{count} immagine"
 msgstr[1] "%{count} immagini"
 
-#: lib/kora_web/live/room_live/show.ex:810
+#: lib/kora_web/live/room_live/show.ex:829
 #, elixir-autogen, elixir-format
 msgid "%{count} image au plus par message."
 msgid_plural "%{count} images au plus par message."
@@ -46,7 +46,7 @@ msgid_plural "%{count} membres."
 msgstr[0] "%{count} membro."
 msgstr[1] "%{count} membri."
 
-#: lib/kora_web/live/room_live/show.ex:1398
+#: lib/kora_web/live/room_live/show.ex:1462
 #, elixir-autogen, elixir-format
 msgid "%{count} membres dans ce %{room}, silencieux compris, dont %{team} de l'équipe."
 msgid_plural "%{count} membres dans ce %{room}, silencieux compris, dont %{team} de l'équipe."
@@ -69,15 +69,15 @@ msgid_plural "%{count} messages qui vous nomment"
 msgstr[0] "%{count} messaggio che La menziona"
 msgstr[1] "%{count} messaggi che La menzionano"
 
-#: lib/kora_web/live/room_live/show.ex:1573
+#: lib/kora_web/live/room_live/show.ex:1638
 #, elixir-autogen, elixir-format
 msgid "%{count} message vous nomme"
 msgid_plural "%{count} messages vous nomment"
 msgstr[0] "%{count} messaggio La menziona"
 msgstr[1] "%{count} messaggi La menzionano"
 
-#: lib/kora_web/live/room_live/show.ex:1535
-#: lib/kora_web/live/room_live/show.ex:1582
+#: lib/kora_web/live/room_live/show.ex:1599
+#: lib/kora_web/live/room_live/show.ex:1647
 #, elixir-autogen, elixir-format
 msgid "%{count} nouveaux messages"
 msgid_plural "%{count} nouveaux messages"
@@ -111,8 +111,8 @@ msgstr "%{day}/%{month}/%{year}"
 msgid "%{month} %{year}"
 msgstr "%{month} %{year}"
 
-#: lib/kora_web/live/room_live/show.ex:88
-#: lib/kora_web/live/room_live/show.ex:878
+#: lib/kora_web/live/room_live/show.ex:103
+#: lib/kora_web/live/room_live/show.ex:924
 #, elixir-autogen, elixir-format
 msgid "%{rooms} en veille"
 msgstr "%{rooms} inattivi"
@@ -144,7 +144,7 @@ msgid_plural "(%{count} images)"
 msgstr[0] "(un'immagine)"
 msgstr[1] "(%{count} immagini)"
 
-#: lib/kora_web/live/room_live/show.ex:1462
+#: lib/kora_web/live/room_live/show.ex:1526
 #, elixir-autogen, elixir-format
 msgid "(vous)"
 msgstr "(Lei)"
@@ -171,7 +171,7 @@ msgstr "3º membro più attivo la settimana scorsa"
 msgid "Actions"
 msgstr "Azioni"
 
-#: lib/kora_web/live/room_live/bulle.ex:153
+#: lib/kora_web/live/room_live/bulle.ex:201
 #, elixir-autogen, elixir-format
 msgid "Actions sur ce message"
 msgstr "Azioni su questo messaggio"
@@ -182,14 +182,14 @@ msgstr "Azioni su questo messaggio"
 msgid "Adresse e-mail"
 msgstr "Indirizzo e-mail"
 
-#: lib/kora_web/live/room_live/bulle.ex:127
-#: lib/kora_web/live/room_live/show.ex:1482
+#: lib/kora_web/live/room_live/bulle.ex:172
+#: lib/kora_web/live/room_live/show.ex:1546
 #, elixir-autogen, elixir-format
 msgid "Agrandir l'image %{filename}"
 msgstr "Ingrandisci l'immagine %{filename}"
 
-#: lib/kora_web/live/room_live/show.ex:1115
-#: lib/kora_web/live/room_live/show.ex:1704
+#: lib/kora_web/live/room_live/show.ex:1172
+#: lib/kora_web/live/room_live/show.ex:1772
 #, elixir-autogen, elixir-format
 msgid "Annuler"
 msgstr "Annulla"
@@ -204,12 +204,12 @@ msgstr "Attenzione:"
 msgid "Aucun %{room} en veille."
 msgstr "Nessun %{room} inattivo."
 
-#: lib/kora_web/live/room_live/show.ex:1045
+#: lib/kora_web/live/room_live/show.ex:1102
 #, elixir-autogen, elixir-format
 msgid "Aucun message pour l'instant. Écrivez le premier : une question, une remarque, une capture d'écran suffit."
 msgstr "Ancora nessun messaggio. Scriva il primo: basta una domanda, un'osservazione, uno screenshot."
 
-#: lib/kora_web/live/room_live/show.ex:864
+#: lib/kora_web/live/room_live/show.ex:910
 #, elixir-autogen, elixir-format
 msgid "Aucune conversation pour l'instant. Pour écrire à un membre, ouvrez sa fiche en cliquant sur son nom."
 msgstr "Ancora nessuna conversazione. Per scrivere a un membro, apra la sua scheda cliccando sul suo nome."
@@ -219,7 +219,7 @@ msgstr "Ancora nessuna conversazione. Per scrivere a un membro, apra la sua sche
 msgid "Aucune donnée patrimoniale : des messages, des salons, des présences."
 msgstr "Nessun dato patrimoniale: messaggi, salotti, presenze."
 
-#: lib/kora_web/live/room_live/show.ex:1472
+#: lib/kora_web/live/room_live/show.ex:1536
 #, elixir-autogen, elixir-format
 msgid "Aucune image pour l'instant."
 msgstr "Ancora nessuna immagine."
@@ -269,62 +269,62 @@ msgstr "Questo link è scaduto o è già stato usato. Richieda una nuova e-mail.
 msgid "Ce lien d'invitation ne fonctionne plus"
 msgstr "Questo link d'invito non funziona più"
 
-#: lib/kora_web/live/room_live/show.ex:631
+#: lib/kora_web/live/room_live/show.ex:646
 #, elixir-autogen, elixir-format
 msgid "Ce message n'a pas pu partir."
 msgstr "Questo messaggio non è potuto partire."
 
-#: lib/kora_web/live/room_live/show.ex:802
+#: lib/kora_web/live/room_live/show.ex:821
 #, elixir-autogen, elixir-format
 msgid "Ce message n'a pas pu partir. Réessayez."
 msgstr "Questo messaggio non è potuto partire. Riprovi."
 
-#: lib/kora_web/live/room_live/show.ex:453
+#: lib/kora_web/live/room_live/show.ex:468
 #, elixir-autogen, elixir-format
 msgid "Ce message ne peut pas être supprimé."
 msgstr "Questo messaggio non può essere eliminato."
 
-#: lib/kora_web/live/room_live/show.ex:229
+#: lib/kora_web/live/room_live/show.ex:244
 #, elixir-autogen, elixir-format
 msgid "Ce message ne peut plus être modifié."
 msgstr "Questo messaggio non può più essere modificato."
 
-#: lib/kora_web/live/room_live/show.ex:713
+#: lib/kora_web/live/room_live/show.ex:728
 #, elixir-autogen, elixir-format
 msgid "Cette conversation n'est plus ouverte."
 msgstr "Questa conversazione non è più aperta."
 
-#: lib/kora_web/live/room_live/show.ex:806
+#: lib/kora_web/live/room_live/show.ex:825
 #, elixir-autogen, elixir-format
 msgid "Cette image dépasse 10 Mo."
 msgstr "Questa immagine supera i 10 MB."
 
-#: lib/kora_web/live/room_live/show.ex:819
+#: lib/kora_web/live/room_live/show.ex:838
 #, elixir-autogen, elixir-format
 msgid "Cette image n'a pas pu être jointe."
 msgstr "Non è stato possibile allegare questa immagine."
 
-#: lib/kora_web/live/room_live/show.ex:696
+#: lib/kora_web/live/room_live/show.ex:711
 #, elixir-autogen, elixir-format
 msgid "Cette personne ne reçoit de messages privés que de l'équipe."
 msgstr "Questa persona riceve messaggi privati solo dal team."
 
-#: lib/kora_web/live/room_live/show.ex:690
+#: lib/kora_web/live/room_live/show.ex:705
 #, elixir-autogen, elixir-format
 msgid "Cette personne ne reçoit plus vos messages privés."
 msgstr "Questa persona non riceve più i Suoi messaggi privati."
 
-#: lib/kora_web/live/room_live/show.ex:1417
+#: lib/kora_web/live/room_live/show.ex:1481
 #, elixir-autogen, elixir-format
 msgid "Ceux qui ont écrit ici, et vous ; un point vert marque ceux qui sont là en ce moment. Les autres membres restent discrets tant qu'ils n'écrivent pas."
 msgstr "Chi ha scritto qui, e Lei; un punto verde indica chi è presente in questo momento. Gli altri membri restano discreti finché non scrivono."
 
-#: lib/kora_web/live/room_live/show.ex:1285
+#: lib/kora_web/live/room_live/show.ex:1349
 #, elixir-autogen, elixir-format
 msgid "Choisir un emoji"
 msgstr "Scegli un emoji"
 
-#: lib/kora_web/live/room_live/show.ex:1259
+#: lib/kora_web/live/room_live/show.ex:1323
 #, elixir-autogen, elixir-format
 msgid "Choisissez un %{room}."
 msgstr "Scelga un %{room}."
@@ -349,7 +349,7 @@ msgstr "Connessione persa"
 msgid "Connexion perdue."
 msgstr "Connessione persa."
 
-#: lib/kora_web/live/room_live/show.ex:950
+#: lib/kora_web/live/room_live/show.ex:1004
 #, elixir-autogen, elixir-format
 msgid "Conversation privée : visible de vous deux seulement."
 msgstr "Conversazione privata: visibile solo a voi due."
@@ -370,7 +370,7 @@ msgstr "Chieda il link d'invito a un amministratore."
 msgid "Depuis votre dernière visite :"
 msgstr "Dalla Sua ultima visita:"
 
-#: lib/kora_web/live/room_live/show.ex:1360
+#: lib/kora_web/live/room_live/show.ex:1424
 #, elixir-autogen, elixir-format
 msgid "Description du %{room}"
 msgstr "Descrizione del %{room}"
@@ -395,7 +395,7 @@ msgstr "Se deselezionato, solo il team %{of_the_place} può scriverLe in privato
 msgid "Déjà membre ?"
 msgstr "Già membro?"
 
-#: lib/kora_web/live/room_live/show.ex:1383
+#: lib/kora_web/live/room_live/show.ex:1447
 #, elixir-autogen, elixir-format
 msgid "En ligne"
 msgstr "Online"
@@ -405,18 +405,18 @@ msgstr "Online"
 msgid "En veille depuis %{date}"
 msgstr "Inattivo dal %{date}"
 
-#: lib/kora_web/live/room_live/show.ex:1372
+#: lib/kora_web/live/room_live/show.ex:1436
 #, elixir-autogen, elixir-format
 msgid "Enregistrement…"
 msgstr "Salvataggio…"
 
-#: lib/kora_web/live/room_live/show.ex:1198
+#: lib/kora_web/live/room_live/show.ex:1262
 #: lib/kora_web/live/room_live/vues.ex:303
 #, elixir-autogen, elixir-format
 msgid "Enregistrer"
 msgstr "Salva"
 
-#: lib/kora_web/live/room_live/show.ex:1374
+#: lib/kora_web/live/room_live/show.ex:1438
 #, elixir-autogen, elixir-format
 msgid "Enregistrer la description"
 msgstr "Salva la descrizione"
@@ -446,35 +446,35 @@ msgstr "Accedi a %{place}"
 msgid "Entrez avec votre adresse e-mail"
 msgstr "Acceda con il Suo indirizzo e-mail"
 
-#: lib/kora_web/live/room_live/show.ex:1202
+#: lib/kora_web/live/room_live/show.ex:1266
 #, elixir-autogen, elixir-format
 msgid "Entrée pour envoyer, Maj + Entrée pour aller à la ligne. **gras** (⌘B), *italique* (⌘I), « - » en début de ligne pour une liste. Collez ou déposez une image pour la joindre."
 msgstr "Invio per inviare, Maiusc + Invio per andare a capo. **grassetto** (⌘B), *corsivo* (⌘I), « - » a inizio riga per un elenco. Incolli o trascini un'immagine per allegarla."
 
-#: lib/kora_web/live/room_live/show.ex:1196
+#: lib/kora_web/live/room_live/show.ex:1260
 #, elixir-autogen, elixir-format
 msgid "Envoi…"
 msgstr "Invio…"
 
-#: lib/kora_web/live/room_live/show.ex:1198
+#: lib/kora_web/live/room_live/show.ex:1262
 #, elixir-autogen, elixir-format
 msgid "Envoyer"
 msgstr "Invia"
 
 #: lib/kora_web/components/core_components.ex:75
-#: lib/kora_web/live/room_live/show.ex:1334
-#: lib/kora_web/live/room_live/show.ex:1675
+#: lib/kora_web/live/room_live/show.ex:1398
+#: lib/kora_web/live/room_live/show.ex:1743
 #, elixir-autogen, elixir-format
 msgid "Fermer"
 msgstr "Chiudi"
 
-#: lib/kora_web/live/room_live/show.ex:941
-#: lib/kora_web/live/room_live/show.ex:1609
+#: lib/kora_web/live/room_live/show.ex:995
+#: lib/kora_web/live/room_live/show.ex:1674
 #, elixir-autogen, elixir-format
 msgid "Fiche de %{name}"
 msgstr "Scheda di %{name}"
 
-#: lib/kora_web/live/room_live/show.ex:1470
+#: lib/kora_web/live/room_live/show.ex:1534
 #, elixir-autogen, elixir-format
 msgid "Galerie"
 msgstr "Galleria"
@@ -489,7 +489,7 @@ msgstr "Ieri"
 msgid "Humeur"
 msgstr "Umore"
 
-#: lib/kora_web/live/room_live/show.ex:1055
+#: lib/kora_web/live/room_live/show.ex:1112
 #, elixir-autogen, elixir-format
 msgid "Ici, seule l'équipe publie. Réagissez avec un emoji, ou écrivez-nous dans le salon des retours."
 msgstr "Qui pubblica solo il team. Reagisca con un emoji, oppure ci scriva nel salotto dei feedback."
@@ -499,7 +499,7 @@ msgstr "Qui pubblica solo il team. Reagisca con un emoji, oppure ci scriva nel s
 msgid "Il a peut-être été remplacé."
 msgstr "Forse è stato sostituito."
 
-#: lib/kora_web/live/room_live/show.ex:1700
+#: lib/kora_web/live/room_live/show.ex:1768
 #, elixir-autogen, elixir-format
 msgid "Il disparaîtra pour tout le monde, et ne pourra pas revenir."
 msgstr "Sparirà per tutti e non potrà essere ripristinato."
@@ -509,7 +509,7 @@ msgstr "Sparirà per tutti e non potrà essere ripristinato."
 msgid "Ils restent lisibles pour l'équipe, et se réveillent seuls dès que quelqu'un y revient."
 msgstr "Restano leggibili per il team e si riattivano da soli non appena qualcuno ci torna."
 
-#: lib/kora_web/live/room_live/bulle.ex:414
+#: lib/kora_web/live/room_live/bulle.ex:614
 #, elixir-autogen, elixir-format
 msgid "Image"
 msgstr "Immagine"
@@ -519,7 +519,7 @@ msgstr "Immagine"
 msgid "Image introuvable."
 msgstr "Immagine non trovata."
 
-#: lib/kora_web/live/room_live/bulle.ex:131
+#: lib/kora_web/live/room_live/bulle.ex:176
 #, elixir-autogen, elixir-format
 msgid "Image jointe : %{filename}"
 msgstr "Immagine allegata: %{filename}"
@@ -534,13 +534,13 @@ msgstr "Immagini, 30 giorni"
 msgid "Indiquez votre adresse e-mail : nous vous envoyons un lien pour entrer, sans mot de passe."
 msgstr "Indichi il Suo indirizzo e-mail: Le inviamo un link per accedere, senza password."
 
-#: lib/kora_web/live/room_live/show.ex:966
+#: lib/kora_web/live/room_live/show.ex:1021
 #, elixir-autogen, elixir-format
 msgid "Infos du %{room}, %{count} en ligne"
 msgstr "Info del %{room}, %{count} online"
 
-#: lib/kora_web/live/room_live/show.ex:1167
-#: lib/kora_web/live/room_live/show.ex:1168
+#: lib/kora_web/live/room_live/show.ex:1227
+#: lib/kora_web/live/room_live/show.ex:1228
 #, elixir-autogen, elixir-format
 msgid "Insérer un emoji"
 msgstr "Inserisci un emoji"
@@ -550,8 +550,8 @@ msgstr "Inserisci un emoji"
 msgid "Invitation"
 msgstr "Invito"
 
-#: lib/kora_web/live/room_live/show.ex:1175
-#: lib/kora_web/live/room_live/show.ex:1178
+#: lib/kora_web/live/room_live/show.ex:1235
+#: lib/kora_web/live/room_live/show.ex:1238
 #, elixir-autogen, elixir-format
 msgid "Joindre des images"
 msgstr "Allega immagini"
@@ -582,12 +582,12 @@ msgstr "Gli altri La vedono con il nome"
 msgid "Les plus actifs, 30 jours"
 msgstr "I più attivi, 30 giorni"
 
-#: lib/kora_web/live/room_live/bulle.ex:262
+#: lib/kora_web/live/room_live/bulle.ex:310
 #, elixir-autogen, elixir-format
 msgid "Marquer traité"
 msgstr "Segna come gestito"
 
-#: lib/kora_web/live/room_live/show.ex:1634
+#: lib/kora_web/live/room_live/show.ex:1702
 #: lib/kora_web/live/room_live/vues.ex:116
 #, elixir-autogen, elixir-format
 msgid "Membre depuis %{date}"
@@ -598,30 +598,31 @@ msgstr "Membro da %{date}"
 msgid "Membre le plus actif la semaine passée"
 msgstr "Membro più attivo la settimana scorsa"
 
-#: lib/kora_web/live/room_live/show.ex:98
-#: lib/kora_web/live/room_live/show.ex:888
-#: lib/kora_web/live/room_live/show.ex:1391
+#: lib/kora_web/live/room_live/show.ex:113
+#: lib/kora_web/live/room_live/show.ex:872
+#: lib/kora_web/live/room_live/show.ex:934
+#: lib/kora_web/live/room_live/show.ex:1455
 #: lib/kora_web/live/room_live/vues.ex:155
 #, elixir-autogen, elixir-format
 msgid "Membres"
 msgstr "Membri"
 
-#: lib/kora_web/live/room_live/show.ex:1081
+#: lib/kora_web/live/room_live/show.ex:1138
 #, elixir-autogen, elixir-format
 msgid "Membres à mentionner"
 msgstr "Membri da menzionare"
 
-#: lib/kora/messaging.ex:1245
+#: lib/kora/messaging.ex:1286
 #, elixir-autogen, elixir-format
 msgid "Message privé de %{name}"
 msgstr "Messaggio privato di %{name}"
 
-#: lib/kora_web/live/room_live/bulle.ex:54
+#: lib/kora_web/live/room_live/bulle.ex:63
 #, elixir-autogen, elixir-format
 msgid "Message supprimé par %{name}"
 msgstr "Messaggio eliminato da %{name}"
 
-#: lib/kora_web/live/room_live/show.ex:1387
+#: lib/kora_web/live/room_live/show.ex:1451
 #, elixir-autogen, elixir-format
 msgid "Messages"
 msgstr "Messaggi"
@@ -636,12 +637,12 @@ msgstr "Messaggi al giorno su 30 giorni"
 msgid "Messages par jour, 30 derniers jours"
 msgstr "Messaggi al giorno, ultimi 30 giorni"
 
-#: lib/kora_web/live/room_live/show.ex:1018
+#: lib/kora_web/live/room_live/show.ex:1074
 #, elixir-autogen, elixir-format
 msgid "Messages plus anciens"
 msgstr "Messaggi meno recenti"
 
-#: lib/kora_web/live/room_live/show.ex:852
+#: lib/kora_web/live/room_live/show.ex:898
 #, elixir-autogen, elixir-format
 msgid "Messages privés"
 msgstr "Messaggi privati"
@@ -656,12 +657,12 @@ msgstr "Messaggi, 30 giorni"
 msgid "Messages, 7 jours"
 msgstr "Messaggi, 7 giorni"
 
-#: lib/kora_web/live/room_live/show.ex:1110
+#: lib/kora_web/live/room_live/show.ex:1167
 #, elixir-autogen, elixir-format
 msgid "Modification"
 msgstr "Modifica"
 
-#: lib/kora_web/live/room_live/bulle.ex:255
+#: lib/kora_web/live/room_live/bulle.ex:303
 #, elixir-autogen, elixir-format
 msgid "Modifier"
 msgstr "Modifica"
@@ -671,12 +672,12 @@ msgstr "Modifica"
 msgid "Ne plus recevoir ces e-mails"
 msgstr "Non ricevere più queste e-mail"
 
-#: lib/kora_web/live/room_live/show.ex:1662
+#: lib/kora_web/live/room_live/show.ex:1730
 #, elixir-autogen, elixir-format
 msgid "Ne plus recevoir ses messages privés"
 msgstr "Non ricevere più i suoi messaggi privati"
 
-#: lib/kora_web/live/room_live/show.ex:1100
+#: lib/kora_web/live/room_live/show.ex:1157
 #, elixir-autogen, elixir-format
 msgid "Ne plus répondre"
 msgstr "Non rispondere più"
@@ -691,13 +692,14 @@ msgstr "Stiamo riprovando; i Suoi messaggi non inviati restano nel campo."
 msgid "Nous réessayons dans un instant."
 msgstr "Riproviamo tra un istante."
 
-#: lib/kora_web/live/room_live/bulle.ex:48
+#: lib/kora_web/live/room_live/bulle.ex:54
+#: lib/kora_web/live/room_live/bulle.ex:58
 #, elixir-autogen, elixir-format
 msgid "Nouveaux messages"
 msgstr "Nuovi messaggi"
 
-#: lib/kora_web/live/room_live/show.ex:1528
-#: lib/kora_web/live/room_live/show.ex:1571
+#: lib/kora_web/live/room_live/show.ex:1592
+#: lib/kora_web/live/room_live/show.ex:1636
 #, elixir-autogen, elixir-format
 msgid "On vous y nomme"
 msgstr "La menzionano"
@@ -712,7 +714,7 @@ msgstr "Apra il link dell'e-mail su questo telefono o computer. Su un altro disp
 msgid "Ouvrir %{room}"
 msgstr "Apri %{room}"
 
-#: lib/kora_web/live/room_live/show.ex:1415
+#: lib/kora_web/live/room_live/show.ex:1479
 #, elixir-autogen, elixir-format
 msgid "Participants"
 msgstr "Partecipanti"
@@ -722,7 +724,7 @@ msgstr "Partecipanti"
 msgid "Pas encore membre ?"
 msgstr "Non è ancora membro?"
 
-#: lib/kora_web/live/room_live/show.ex:1123
+#: lib/kora_web/live/room_live/show.ex:1180
 #, elixir-autogen, elixir-format
 msgid "Pas envoyé :"
 msgstr "Non inviato:"
@@ -732,7 +734,7 @@ msgstr "Non inviato:"
 msgid "Photo introuvable."
 msgstr "Foto non trovata."
 
-#: lib/kora_web/live/room_live/bulle.ex:241
+#: lib/kora_web/live/room_live/bulle.ex:289
 #, elixir-autogen, elixir-format
 msgid "Plus de réactions"
 msgstr "Altre reazioni"
@@ -769,7 +771,7 @@ msgstr "Ricevi il mio link"
 msgid "Recevoir un e-mail quand on me répond, et au plus un récapitulatif par jour des %{rooms} où il y a du nouveau"
 msgstr "Ricevere un'e-mail quando qualcuno mi risponde e al massimo un riepilogo al giorno dei %{rooms} in cui ci sono novità"
 
-#: lib/kora_web/live/room_live/show.ex:1671
+#: lib/kora_web/live/room_live/show.ex:1739
 #, elixir-autogen, elixir-format
 msgid "Recevoir à nouveau ses messages privés"
 msgstr "Ricevere di nuovo i suoi messaggi privati"
@@ -797,12 +799,12 @@ msgstr "Unisciti"
 msgid "Rejoindre %{name}"
 msgstr "Unisciti a %{name}"
 
-#: lib/kora_web/live/room_live/show.ex:1011
+#: lib/kora_web/live/room_live/show.ex:1067
 #, elixir-autogen, elixir-format
 msgid "Retirer"
 msgstr "Rimuovi"
 
-#: lib/kora_web/live/room_live/show.ex:1144
+#: lib/kora_web/live/room_live/show.ex:1201
 #, elixir-autogen, elixir-format
 msgid "Retirer %{filename}"
 msgstr "Rimuovi %{filename}"
@@ -812,7 +814,7 @@ msgstr "Rimuovi %{filename}"
 msgid "Rien reçu après quelques minutes ? Regardez dans les indésirables, puis"
 msgstr "Nulla ricevuto dopo qualche minuto? Controlli nella posta indesiderata, poi"
 
-#: lib/kora_web/live/room_live/bulle.ex:262
+#: lib/kora_web/live/room_live/bulle.ex:310
 #, elixir-autogen, elixir-format
 msgid "Rouvrir"
 msgstr "Riapri"
@@ -827,23 +829,23 @@ msgstr "Reazioni"
 msgid "Réactions, 30 jours"
 msgstr "Reazioni, 30 giorni"
 
-#: lib/kora_web/live/room_live/bulle.ex:234
+#: lib/kora_web/live/room_live/bulle.ex:282
 #, elixir-autogen, elixir-format
 msgid "Réagir %{emoji}"
 msgstr "Reagisci %{emoji}"
 
-#: lib/kora_web/live/room_live/show.ex:113
-#: lib/kora_web/live/room_live/show.ex:907
+#: lib/kora_web/live/room_live/show.ex:128
+#: lib/kora_web/live/room_live/show.ex:953
 #, elixir-autogen, elixir-format
 msgid "Réglages"
 msgstr "Impostazioni"
 
-#: lib/kora_web/live/room_live/bulle.ex:248
+#: lib/kora_web/live/room_live/bulle.ex:296
 #, elixir-autogen, elixir-format
 msgid "Répondre"
 msgstr "Rispondi"
 
-#: lib/kora_web/live/room_live/show.ex:1092
+#: lib/kora_web/live/room_live/show.ex:1149
 #, elixir-autogen, elixir-format
 msgid "Réponse à %{name}"
 msgstr "Risposta a %{name}"
@@ -854,7 +856,7 @@ msgstr "Risposta a %{name}"
 msgid "Réservé aux administrateurs."
 msgstr "Riservato agli amministratori."
 
-#: lib/kora_web/live/room_live/show.ex:817
+#: lib/kora_web/live/room_live/show.ex:836
 #, elixir-autogen, elixir-format
 msgid "Seules les images JPEG, PNG, WebP ou GIF passent."
 msgstr "Sono accettate solo immagini JPEG, PNG, WebP o GIF."
@@ -869,19 +871,20 @@ msgstr "Se questo indirizzo appartiene a un membro, è appena partita un'e-mail.
 msgid "Sortir sur cet appareil"
 msgstr "Esci su questo dispositivo"
 
-#: lib/kora_web/live/room_live/show.ex:104
-#: lib/kora_web/live/room_live/show.ex:898
+#: lib/kora_web/live/room_live/show.ex:119
+#: lib/kora_web/live/room_live/show.ex:879
+#: lib/kora_web/live/room_live/show.ex:944
 #, elixir-autogen, elixir-format
 msgid "Statistiques"
 msgstr "Statistiche"
 
-#: lib/kora_web/live/room_live/bulle.ex:276
-#: lib/kora_web/live/room_live/show.ex:1707
+#: lib/kora_web/live/room_live/bulle.ex:324
+#: lib/kora_web/live/room_live/show.ex:1775
 #, elixir-autogen, elixir-format
 msgid "Supprimer"
 msgstr "Elimina"
 
-#: lib/kora_web/live/room_live/show.ex:1697
+#: lib/kora_web/live/room_live/show.ex:1765
 #, elixir-autogen, elixir-format
 msgid "Supprimer ce message ?"
 msgstr "Eliminare questo messaggio?"
@@ -892,8 +895,8 @@ msgstr "Eliminare questo messaggio?"
 msgid "Sur un autre appareil, tapez plutôt ce code :"
 msgstr "Su un altro dispositivo, digiti invece questo codice:"
 
-#: lib/kora_web/live/room_live/show.ex:931
-#: lib/kora_web/live/room_live/show.ex:1228
+#: lib/kora_web/live/room_live/show.ex:981
+#: lib/kora_web/live/room_live/show.ex:1292
 #, elixir-autogen, elixir-format
 msgid "Tous les %{rooms}"
 msgstr "Tutti i %{rooms}"
@@ -903,12 +906,12 @@ msgstr "Tutti i %{rooms}"
 msgid "Tout lire :"
 msgstr "Leggi tutto:"
 
-#: lib/kora_web/live/room_live/bulle.ex:165
+#: lib/kora_web/live/room_live/bulle.ex:213
 #, elixir-autogen, elixir-format
 msgid "Traité"
 msgstr "Gestito"
 
-#: lib/kora_web/live/room_live/bulle.ex:164
+#: lib/kora_web/live/room_live/bulle.ex:212
 #, elixir-autogen, elixir-format
 msgid "Traité par %{name}"
 msgstr "Gestito da %{name}"
@@ -948,7 +951,7 @@ msgstr "Si è verificato un problema"
 msgid "Un seul e-mail par jour, et seulement s'il y a du nouveau pour vous."
 msgstr "Una sola e-mail al giorno, e solo se ci sono novità per Lei."
 
-#: lib/kora_web/live/room_live/show.ex:586
+#: lib/kora_web/live/room_live/show.ex:601
 #, elixir-autogen, elixir-format
 msgid "Une des pièces jointes n'est pas une image lisible : JPEG, PNG, WebP ou GIF."
 msgstr "Uno degli allegati non è un'immagine leggibile: JPEG, PNG, WebP o GIF."
@@ -958,12 +961,12 @@ msgstr "Uno degli allegati non è un'immagine leggibile: JPEG, PNG, WebP o GIF."
 msgid "Venus cette semaine"
 msgstr "Passati questa settimana"
 
-#: lib/kora_web/live/room_live/show.ex:1406
+#: lib/kora_web/live/room_live/show.ex:1470
 #, elixir-autogen, elixir-format
 msgid "Visible de l'équipe seulement pour l'instant."
 msgstr "Per ora visibile solo al team."
 
-#: lib/kora_web/live/room_live/bulle.ex:71
+#: lib/kora_web/live/room_live/bulle.ex:86
 #, elixir-autogen, elixir-format
 msgid "Voir la fiche de %{name}"
 msgstr "Vedi la scheda di %{name}"
@@ -989,7 +992,7 @@ msgstr "Il Suo codice"
 msgid "Votre lien pour entrer dans %{place}"
 msgstr "Il Suo link per accedere a %{place}"
 
-#: lib/kora_web/live/room_live/show.ex:1183
+#: lib/kora_web/live/room_live/show.ex:1243
 #, elixir-autogen, elixir-format
 msgid "Votre message dans %{room_name}"
 msgstr "Il Suo messaggio in %{room_name}"
@@ -1014,12 +1017,12 @@ msgstr "Il Suo nome, perché gli altri sappiano chi parla, e il Suo indirizzo e-
 msgid "Votre prénom, tel que les autres le voient"
 msgstr "Il Suo nome, come lo vedono gli altri"
 
-#: lib/kora_web/live/room_live/show.ex:693
+#: lib/kora_web/live/room_live/show.ex:708
 #, elixir-autogen, elixir-format
 msgid "Vous avez bloqué cette personne. Débloquez-la depuis sa fiche pour lui écrire."
 msgstr "Ha bloccato questa persona. La sblocchi dalla sua scheda per scriverle."
 
-#: lib/kora_web/live/room_live/show.ex:700
+#: lib/kora_web/live/room_live/show.ex:715
 #, elixir-autogen, elixir-format
 msgid "Vous avez choisi de ne recevoir de messages privés que de l'équipe : changez-le dans vos réglages pour écrire aux membres."
 msgstr "Ha scelto di ricevere messaggi privati solo dal team: lo modifichi nelle Sue impostazioni per scrivere ai membri."
@@ -1030,7 +1033,7 @@ msgstr "Ha scelto di ricevere messaggi privati solo dal team: lo modifichi nelle
 msgid "Vous n'avez rien demandé ? Ignorez cet e-mail : personne n'entre sans ce lien."
 msgstr "Non ha richiesto nulla? Ignori questa e-mail: nessuno accede senza questo link."
 
-#: lib/kora_web/live/room_live/show.ex:706
+#: lib/kora_web/live/room_live/show.ex:721
 #, elixir-autogen, elixir-format
 msgid "Vous pourrez lui écrire quand elle aura écrit dans un %{room} que vous partagez."
 msgstr "Potrà scriverle quando questa persona avrà scritto in un %{room} che condividete."
@@ -1051,7 +1054,7 @@ msgstr "Presto lascerà « %{room} »"
 msgid "Vous y gardez accès jusqu'au %{date}, le temps de dire au revoir ou de retrouver un échange."
 msgstr "Ci mantiene l'accesso fino al %{date}, il tempo di salutare o di ritrovare una conversazione."
 
-#: lib/kora_web/live/room_live/show.ex:1446
+#: lib/kora_web/live/room_live/show.ex:1510
 #: lib/kora_web/live/room_live/vues.ex:112
 #, elixir-autogen, elixir-format
 msgid "admin"
@@ -1077,7 +1080,7 @@ msgstr "aprile"
 msgid "calculé"
 msgstr "calcolato"
 
-#: lib/kora_web/live/room_live/show.ex:1110
+#: lib/kora_web/live/room_live/show.ex:1167
 #, elixir-autogen, elixir-format
 msgid "de votre message"
 msgstr "del Suo messaggio"
@@ -1102,17 +1105,17 @@ msgstr "di cui %{detail}"
 msgid "décembre"
 msgstr "dicembre"
 
-#: lib/kora_web/live/room_live/show.ex:1459
+#: lib/kora_web/live/room_live/show.ex:1523
 #, elixir-autogen, elixir-format
 msgid "en ligne"
 msgstr "online"
 
-#: lib/kora_web/live/room_live/show.ex:974
+#: lib/kora_web/live/room_live/show.ex:1029
 #, elixir-autogen, elixir-format
 msgid "en ligne · Infos"
 msgstr "online · Info"
 
-#: lib/kora_web/live/room_live/show.ex:1566
+#: lib/kora_web/live/room_live/show.ex:1631
 #: lib/kora_web/live/room_live/vues.ex:213
 #, elixir-autogen, elixir-format
 msgid "en veille"
@@ -1174,7 +1177,7 @@ msgstr "marzo"
 msgid "mercredi"
 msgstr "mercoledì"
 
-#: lib/kora_web/live/room_live/bulle.ex:143
+#: lib/kora_web/live/room_live/bulle.ex:191
 #, elixir-autogen, elixir-format
 msgid "modifié"
 msgstr "modificato"
@@ -1219,22 +1222,22 @@ msgstr "venerdì"
 msgid "venu %{day}"
 msgstr "ultima visita: %{day}"
 
-#: lib/kora_web/live/room_live/show.ex:1189
+#: lib/kora_web/live/room_live/show.ex:1252
 #, elixir-autogen, elixir-format
 msgid "Écrire un message"
 msgstr "Scrivi un messaggio"
 
-#: lib/kora_web/live/room_live/show.ex:1648
+#: lib/kora_web/live/room_live/show.ex:1716
 #, elixir-autogen, elixir-format
 msgid "Écrire un message privé"
 msgstr "Scrivi un messaggio privato"
 
-#: lib/kora_web/live/room_live/bulle.ex:269
+#: lib/kora_web/live/room_live/bulle.ex:317
 #, elixir-autogen, elixir-format
 msgid "Épingler en haut du %{room}"
 msgstr "Fissa in cima al %{room}"
 
-#: lib/kora_web/live/room_live/show.ex:997
+#: lib/kora_web/live/room_live/show.ex:1053
 #, elixir-autogen, elixir-format
 msgid "Épinglé"
 msgstr "Fissato"
@@ -1249,12 +1252,12 @@ msgstr "solo team"
 msgid "équipe, jusqu'au lancement"
 msgstr "team, fino al lancio"
 
-#: lib/kora_web/live/room_live/show.ex:915
+#: lib/kora_web/live/room_live/show.ex:961
 #, elixir-autogen, elixir-format
 msgid "← Retour à %{host}"
 msgstr "← Torna a %{host}"
 
-#: lib/kora_web/live/room_live/show.ex:718
+#: lib/kora_web/live/room_live/show.ex:733
 #, elixir-autogen, elixir-format
 msgid "Ce %{room} est archivé : vous pouvez relire les messages, mais plus en écrire."
 msgstr "Questo %{room} è archiviato: può ancora rileggere i messaggi, ma non scriverne di nuovi."
@@ -1279,7 +1282,7 @@ msgstr "Nessun %{room} archiviato."
 msgid "Au quotidien"
 msgstr "Quotidiano"
 
-#: lib/kora_web/live/room_live/show.ex:1041
+#: lib/kora_web/live/room_live/show.ex:1098
 #, elixir-autogen, elixir-format
 msgid "Aucune annonce pour l'instant. Les nouveautés et les messages de l'équipe arriveront ici."
 msgstr "Ancora nessun annuncio. Le novità e i messaggi del team arriveranno qui."
@@ -1316,7 +1319,7 @@ msgid_plural "Un %{room} sans membre passe en veille ; un membre qui n'y a plus 
 msgstr[0] "Un %{room} senza membri diventa inattivo; un membro che non ne fa più parte lo conserva per %{count} giorno, avvisato via e-mail."
 msgstr[1] "Un %{room} senza membri diventa inattivo; un membro che non ne fa più parte lo conserva per %{count} giorni, avvisato via e-mail."
 
-#: lib/kora_web/live/room_live/show.ex:1351
+#: lib/kora_web/live/room_live/show.ex:1415
 #, elixir-autogen, elixir-format
 msgid "Description tenue par %{host}"
 msgstr "Descrizione gestita da %{host}"
@@ -1351,18 +1354,29 @@ msgstr "Per persone e mani, nelle reazioni e nel selettore di emoji."
 msgid "Teint des émojis"
 msgstr "Tonalità della pelle delle emoji"
 
-#: lib/kora_web/live/room_live/show.ex:1422
+#: lib/kora_web/live/room_live/show.ex:1486
 #, elixir-autogen, elixir-format
 msgid "Tous les membres du %{room} ; un point vert marque ceux qui sont là en ce moment."
 msgstr "Tutti i membri del %{room}; un punto verde indica chi è presente in questo momento."
 
-#: lib/kora_web/live/room_live/show.ex:1409
+#: lib/kora_web/live/room_live/show.ex:1473
 #, elixir-autogen, elixir-format
 msgid "Visible de l'équipe et des modérateurs du %{room} seulement."
 msgstr "Visibile solo al team e ai moderatori del %{room}."
 
-#: lib/kora_web/live/room_live/bulle.ex:90
-#: lib/kora_web/live/room_live/show.ex:1452
+#: lib/kora_web/live/room_live/bulle.ex:113
+#: lib/kora_web/live/room_live/bulle.ex:130
+#: lib/kora_web/live/room_live/show.ex:1516
 #, elixir-autogen, elixir-format
 msgid "modérateur"
 msgstr "moderatore"
+
+#: lib/kora_web/live/room_live/show.ex:856
+#, elixir-autogen, elixir-format
+msgid "Le Club"
+msgstr "Il Club"
+
+#: lib/kora_web/live/room_live/show.ex:1251
+#, elixir-autogen, elixir-format
+msgid "Écrire dans # %{room_name}…"
+msgstr "Scrivi in # %{room_name}…"

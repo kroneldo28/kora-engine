@@ -1,0 +1,52 @@
+defmodule KoraWeb.MembersLiveTest do
+  use KoraWeb.ConnCase, async: false
+
+  import Phoenix.LiveViewTest
+  import Kora.Fixtures
+
+  setup %{conn: conn} do
+    account = account_fixture()
+
+    %{
+      account: account,
+      member: user_fixture(account, %{"name" => "Awa"}),
+      conn: %{conn | host: "club.lvh.me"}
+    }
+  end
+
+  test "administrators see every member", %{conn: conn, account: account} do
+    {:ok, _view, html} = live(sign_in(conn, admin_fixture(account)), ~p"/membres")
+    assert html =~ "Awa"
+    assert html =~ "2 membres"
+    # Shown where the messages are: the rooms stay on the side (D018).
+    assert html =~ "Vos retours"
+    assert html =~ "à sa première visite du club"
+  end
+
+  test "members do not", %{conn: conn, member: member} do
+    assert {:error, {:live_redirect, %{to: "/salons"}}} =
+             live(sign_in(conn, member), ~p"/membres")
+  end
+
+  test "someone who came from the host has no sign-out of their own in the club", %{
+    conn: conn,
+    account: account
+  } do
+    {:ok, from_host} = Kora.Accounts.enter_from_application(account, sso_claims())
+    {:ok, _view, html} = live(sign_in(conn, from_host), ~p"/reglages")
+    refute html =~ "Sortir sur cet appareil"
+  end
+
+  test "settings open beside the rooms and save there", %{conn: conn, member: member} do
+    {:ok, view, html} = live(sign_in(conn, member), ~p"/reglages")
+    assert html =~ "Vos retours"
+
+    html =
+      view
+      |> form("#reglages", reglages: %{name: "Awa K.", notify_by_email: "false"})
+      |> render_submit()
+
+    assert html =~ "Awa K."
+    refute Kora.Repo.reload!(member).notify_by_email
+  end
+end

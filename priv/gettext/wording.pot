@@ -1,0 +1,82 @@
+## This file is a PO Template file.
+##
+## "msgid"s here are often extracted from source code.
+## Add new messages manually only if they're dynamic
+## messages that can't be statically extracted.
+##
+## Run "mix gettext.extract" to bring this file up to
+## date. Leave "msgstr"s empty as changing them here has no
+## effect: edit them in PO (.po) files instead.
+#
+msgid ""
+msgstr ""
+
+#: lib/kora/wording.ex:42
+#, elixir-autogen, elixir-format
+msgid "Baraza"
+msgstr ""
+
+#: lib/kora/wording.ex:40
+#, elixir-autogen, elixir-format
+msgid "Ouvrir Baraza"
+msgstr ""
+
+#: lib/kora/wording.ex:33
+#, elixir-autogen, elixir-format
+msgid "Ouvrir le club"
+msgstr ""
+
+#: lib/kora/wording.ex:34
+#, elixir-autogen, elixir-format
+msgid "admin du club"
+msgstr ""
+
+#: lib/kora/wording.ex:32
+#, elixir-autogen, elixir-format
+msgid "au club"
+msgstr ""
+
+#: lib/kora/wording.ex:39
+#, elixir-autogen, elixir-format
+msgid "dans Baraza"
+msgstr ""
+
+#: lib/kora/wording.ex:43
+#, elixir-autogen, elixir-format
+msgid "de Baraza"
+msgstr ""
+
+#: lib/kora/wording.ex:36
+#, elixir-autogen, elixir-format
+msgid "du club"
+msgstr ""
+
+#: lib/kora/wording.ex:44
+#, elixir-autogen, elixir-format
+msgid "kibaraza"
+msgstr ""
+
+#: lib/kora/wording.ex:45
+#, elixir-autogen, elixir-format
+msgid "kibarazas"
+msgstr ""
+
+#: lib/kora/wording.ex:35
+#, elixir-autogen, elixir-format
+msgid "le club"
+msgstr ""
+
+#: lib/kora/wording.ex:37
+#, elixir-autogen, elixir-format
+msgid "salon"
+msgstr ""
+
+#: lib/kora/wording.ex:38
+#, elixir-autogen, elixir-format
+msgid "salons"
+msgstr ""
+
+#: lib/kora/wording.ex:41
+#, elixir-autogen, elixir-format
+msgid "équipe Kwemou"
+msgstr ""

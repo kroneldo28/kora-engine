@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html
+  lang={if assigns[:current_account], do: Gettext.get_locale(KoraWeb.Gettext), else: "en"}
+  data-theme={assigns[:current_account] && @current_account.theme}
+>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="csrf-token" content={get_csrf_token()} />
+    <%= if assigns[:current_account] do %>
+      <.live_title default={@current_account.name} suffix={" · " <> @current_account.name}>
+        {assigns[:page_title]}
+      </.live_title>
+      <meta name="robots" content="noindex" />
+      <meta
+        name="theme-color"
+        content={if @current_account.theme == "kwemou", do: "#f5ead8", else: "#0d3b2e"}
+      />
+    <% else %>
+      <.live_title default="Kora - Build Thriving Communities" suffix=" · Kora">
+        {assigns[:page_title]}
+      </.live_title>
+      <meta
+        name="description"
+        content="Kora is a white-label community platform with real-time messaging, rankings, and gamification. Create your own community in minutes."
+      />
+    <% end %>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      :if={assigns[:current_account] && @current_account.theme == "patrimoware"}
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      :if={assigns[:current_account] && @current_account.theme == "kwemou"}
+      href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Figtree:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      :if={!(assigns[:current_account] && @current_account.theme in ["patrimoware", "kwemou"])}
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Sora:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link phx-track-static rel="stylesheet" href={~p"/assets/css/app.css"} />
+    <script defer phx-track-static type="text/javascript" src={~p"/assets/js/app.js"}>
+    </script>
+    <script>
+      (() => {
+        const setTheme = (theme) => {
+          if (theme === "system") {
+            localStorage.removeItem("phx:theme");
+            document.documentElement.removeAttribute("data-theme");
+          } else {
+            localStorage.setItem("phx:theme", theme);
+            document.documentElement.setAttribute("data-theme", theme);
+          }
+        };
+        if (!document.documentElement.hasAttribute("data-theme")) {
+          setTheme(localStorage.getItem("phx:theme") || "system");
+        }
+        window.addEventListener("storage", (e) => e.key === "phx:theme" && setTheme(e.newValue || "system"));
+        
+        window.addEventListener("phx:set-theme", (e) => setTheme(e.target.dataset.phxTheme));
+      })();
+    </script>
+  </head>
+  <body>
+    {@inner_content}
+  </body>
+</html>

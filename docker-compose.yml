@@ -1,0 +1,26 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: kora_dev
+    ports:
+      - "5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  app:
+    build: .
+    ports:
+      - "4000:4000"
+    environment:
+      DATABASE_URL: postgres://postgres:postgres@db:5432/kora_dev
+      SECRET_KEY_BASE: ${SECRET_KEY_BASE:-change-me-in-production}
+      PHX_HOST: localhost
+      PHX_SERVER: true
+    depends_on:
+      - db
+
+volumes:
+  pgdata:

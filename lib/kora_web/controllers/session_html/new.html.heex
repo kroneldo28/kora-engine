@@ -1,0 +1,25 @@
+<Layouts.auth flash={@flash} account={@current_account} title={gettext("Entrer")}>
+  <:intro>
+    {gettext(
+      "Indiquez votre adresse e-mail : nous vous envoyons un lien pour entrer, sans mot de passe."
+    )}
+  </:intro>
+  <.form for={%{}} as={:session} action={~p"/entrer"} class="flex flex-col gap-4">
+    <label class="flex flex-col gap-1.5">
+      <span class="text-sm font-medium">{gettext("Adresse e-mail")}</span>
+      <input
+        type="email"
+        name="email"
+        value={@email}
+        required
+        autocomplete="email"
+        autofocus
+        class="input input-bordered w-full"
+      />
+    </label>
+    <button type="submit" class="btn btn-primary">{gettext("Recevoir mon lien")}</button>
+  </.form>
+  <p class="mt-5 text-sm text-base-content/80">
+    {gettext("Pas encore membre ?")} {Layouts.join_hint()}
+  </p>
+</Layouts.auth>

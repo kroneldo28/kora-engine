@@ -1,0 +1,82 @@
+## "msgid"s in this file come from POT (.pot) files.
+###
+### Do not add, change, or remove "msgid"s manually here as
+### they're tied to the ones in the corresponding POT file
+### (with the same domain).
+###
+### Use "mix gettext.extract --merge" or "mix gettext.merge"
+### to merge POT files into PO files.
+msgid ""
+msgstr ""
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: lib/kora/wording.ex:42
+#, elixir-autogen, elixir-format
+msgid "Baraza"
+msgstr "Baraza"
+
+#: lib/kora/wording.ex:40
+#, elixir-autogen, elixir-format
+msgid "Ouvrir Baraza"
+msgstr "Baraza öffnen"
+
+#: lib/kora/wording.ex:33
+#, elixir-autogen, elixir-format
+msgid "Ouvrir le club"
+msgstr "Club öffnen"
+
+#: lib/kora/wording.ex:34
+#, elixir-autogen, elixir-format
+msgid "admin du club"
+msgstr "Club-Admin"
+
+#: lib/kora/wording.ex:32
+#, elixir-autogen, elixir-format
+msgid "au club"
+msgstr "im Club"
+
+#: lib/kora/wording.ex:39
+#, elixir-autogen, elixir-format
+msgid "dans Baraza"
+msgstr "in Baraza"
+
+#: lib/kora/wording.ex:43
+#, elixir-autogen, elixir-format
+msgid "de Baraza"
+msgstr "von Baraza"
+
+#: lib/kora/wording.ex:36
+#, elixir-autogen, elixir-format
+msgid "du club"
+msgstr "des Clubs"
+
+#: lib/kora/wording.ex:44
+#, elixir-autogen, elixir-format
+msgid "kibaraza"
+msgstr "kibaraza"
+
+#: lib/kora/wording.ex:45
+#, elixir-autogen, elixir-format
+msgid "kibarazas"
+msgstr "kibarazas"
+
+#: lib/kora/wording.ex:35
+#, elixir-autogen, elixir-format
+msgid "le club"
+msgstr "der Club"
+
+#: lib/kora/wording.ex:37
+#, elixir-autogen, elixir-format
+msgid "salon"
+msgstr "Raum"
+
+#: lib/kora/wording.ex:38
+#, elixir-autogen, elixir-format
+msgid "salons"
+msgstr "Räume"
+
+#: lib/kora/wording.ex:41
+#, elixir-autogen, elixir-format
+msgid "équipe Kwemou"
+msgstr "Kwemou-Team"

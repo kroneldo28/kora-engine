@@ -1,0 +1,20 @@
+<Layouts.auth
+  flash={@flash}
+  account={@current_account}
+  title={
+    gettext("%{the_place} n'a pas pu s'ouvrir",
+      the_place: String.capitalize(Kora.Wording.get(:the_place))
+    )
+  }
+>
+  <:intro>
+    {gettext(
+      "L'accès préparé par %{host} a expiré, ce qui arrive si la page est restée ouverte longtemps.",
+      host: Layouts.host_name()
+    )}
+    {gettext("Rechargez la page %{of_the_place} dans %{host} : l'accès se renouvelle tout seul.",
+      of_the_place: Kora.Wording.get(:of_the_place),
+      host: Layouts.host_name()
+    )}
+  </:intro>
+</Layouts.auth>

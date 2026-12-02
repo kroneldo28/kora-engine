@@ -1,0 +1,31 @@
+<Layouts.auth
+  flash={@flash}
+  account={@current_account}
+  title={gettext("Rejoindre %{name}", name: @current_account.name)}
+>
+  <:intro>
+    {gettext(
+      "Votre prénom, pour que les autres sachent qui parle, et votre adresse e-mail, pour recevoir votre lien d'entrée. Pas de mot de passe."
+    )}
+  </:intro>
+  <.form for={@form} action={~p"/rejoindre/#{@join_code}"} class="flex flex-col gap-4">
+    <.input
+      field={@form[:name]}
+      type="text"
+      label={gettext("Prénom, ou prénom et nom")}
+      required
+      autocomplete="name"
+    />
+    <.input
+      field={@form[:email_address]}
+      type="email"
+      label={gettext("Adresse e-mail")}
+      required
+      autocomplete="email"
+    />
+    <button type="submit" class="btn btn-primary">{gettext("Recevoir mon lien")}</button>
+  </.form>
+  <p class="mt-5 text-xs text-base-content/70">
+    {gettext("Votre prénom est visible des autres membres, votre adresse e-mail ne l'est pas.")}
+  </p>
+</Layouts.auth>

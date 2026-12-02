@@ -1,0 +1,13 @@
+<Layouts.auth
+  flash={@flash}
+  account={@current_account}
+  title={gettext("Ce lien d'invitation ne fonctionne plus")}
+>
+  <:intro>
+    {gettext("Il a peut-être été remplacé.")} {Layouts.join_hint()}
+  </:intro>
+  <p class="text-sm">
+    {gettext("Déjà membre ?")}
+    <.link href={~p"/entrer"} class="underline">{gettext("Entrez avec votre adresse e-mail")}</.link>.
+  </p>
+</Layouts.auth>

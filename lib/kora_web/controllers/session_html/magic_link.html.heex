@@ -1,0 +1,8 @@
+<Layouts.auth flash={@flash} account={@current_account} title={gettext("Entrer")}>
+  <:intro>{gettext("Un clic, et vous êtes dans %{name}.", name: @current_account.name)}</:intro>
+  <.form for={%{}} as={:session} action={~p"/entrer/lien/#{@token}"}>
+    <button type="submit" class="btn btn-primary w-full">
+      {gettext("Entrer dans %{name}", name: @current_account.name)}
+    </button>
+  </.form>
+</Layouts.auth>
